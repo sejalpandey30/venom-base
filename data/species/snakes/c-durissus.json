@@ -1,0 +1,88 @@
+{
+  "id": "c_durissus",
+  "slug": "c-durissus",
+  "scientificName": "Crotalus durissus",
+  "commonNames": ["South American rattlesnake"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Crotalinae",
+    "genus": "Crotalus",
+    "species": "durissus",
+    "subspecies": ["C. d. terrificus", "C. d. collilineatus", "C. d. cascavella", "C. d. ruruima"],
+    "ncbiTaxId": 8732,
+    "whoCategory": "1"
+  },
+  "regions": ["Brazil", "Argentina", "South America"],
+  "primaryVenomTypes": ["neurotoxic", "presynaptic_neurotoxic", "myotoxic", "nephrotoxic"],
+  "toxinFamilyIds": ["PLA2", "SVMP", "CTL", "SVSP"],
+  "summary": "Brazil's most lethal rattlesnake. Venom is usually neurotoxic (Type II) and dominated by crotoxin, with notable variation between populations.",
+  "distribution": {
+    "text": "Most of South America; in Brazil a single species with several subspecies (C. d. terrificus, collilineatus, cascavella, ruruima).",
+    "refIds": ["pmc7187639", "pmc7449379"]
+  },
+  "composition": [
+    {
+      "population": "Main toxins",
+      "finding": "Crotoxin, convulxin, gyroxin and crotamine; crotamine is present or absent depending on subspecies and origin.",
+      "refIds": ["pmc7187639"]
+    },
+    {
+      "population": "Crotoxin",
+      "finding": "A neurotoxic PLA2 making up 70-90% of the venom proteome.",
+      "refIds": ["pmc5427561"]
+    },
+    {
+      "population": "Geographic variation",
+      "finding": "PLA2 isoform complexity varies geographically and may explain greater neurotoxicity in some regions.",
+      "refIds": ["pmc7449379"]
+    },
+    {
+      "population": "Roraima (C. d. ruruima)",
+      "finding": "Shows hemorrhagic Type I venom, unusual for South America.",
+      "refIds": ["cdurissus_ruruima_2025"]
+    }
+  ],
+  "quantified": [
+    { "toxinFamilyId": "PLA2", "population": "General proteome (crotoxin)", "minPct": 70, "maxPct": 90, "basis": "proteome", "refId": "pmc5427561" }
+  ],
+  "antivenom": {
+    "coveredByIds": ["butantan_anticrotalic", "anavip"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Butantan's anticrotalic serum is made from C. d. terrificus and C. d. collilineatus venoms (50% each); using both crotamine-positive and -negative venoms is advised.",
+        "antivenomIds": ["butantan_anticrotalic"],
+        "refIds": ["pmc5427561"],
+        "evidenceType": "production"
+      },
+      {
+        "text": "Antivenom raised against a mixture with 20% crotamine and 57% crotoxin reacted with most venom components.",
+        "antivenomIds": ["butantan_anticrotalic"],
+        "refIds": ["pmc5427561"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "Crotalus antivenom did not reduce hemorrhage caused by Type I (ruruima) venom.",
+        "antivenomIds": ["butantan_anticrotalic"],
+        "refIds": ["cdurissus_ruruima_2025"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["Crotoxin (PLA2)", "Crotamine", "Convulxin (CTL)", "Gyroxin (SVSP)"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmc7449379" },
+    { "label": "S2", "refId": "pmc7187639" },
+    { "label": "S3", "refId": "pmc5427561" },
+    { "label": "S4", "refId": "cdurissus_ruruima_2025" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8732", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8732" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

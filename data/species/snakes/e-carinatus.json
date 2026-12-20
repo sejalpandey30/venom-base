@@ -1,0 +1,86 @@
+{
+  "id": "e_carinatus",
+  "slug": "e-carinatus",
+  "scientificName": "Echis carinatus",
+  "commonNames": ["Saw-scaled viper"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Viperinae",
+    "genus": "Echis",
+    "species": "carinatus",
+    "subspecies": ["E. c. carinatus", "E. c. sochureki"],
+    "ncbiTaxId": 40353,
+    "whoCategory": "1"
+  },
+  "regions": ["India", "Sri Lanka", "Middle East"],
+  "primaryVenomTypes": ["hemotoxic", "procoagulant", "cytotoxic"],
+  "toxinFamilyIds": ["SVMP", "PLA2", "SVSP", "CTL"],
+  "summary": "A Big Four species and a category I medically important snake in India. Two subspecies occur there: E. c. carinatus (peninsular India) and E. c. sochureki (northwest India). Indian polyvalent antivenom performs poorly against the northwestern form.",
+  "distribution": {
+    "text": "Found from Sri Lanka to eastern Iraq. E. c. carinatus is confined to peninsular India; E. c. sochureki occurs in the arid northwest, including Rajasthan.",
+    "refIds": ["pmc7322182", "pmc12845857"]
+  },
+  "composition": [
+    {
+      "population": "E. c. sochureki, Rajasthan",
+      "finding": "148-174 toxin isoforms from 21-25 families in 22 snakes; high abundance of SVMPs, especially class III.",
+      "refIds": ["pmc12845857"]
+    },
+    {
+      "population": "E. c. carinatus, southern India",
+      "finding": "First tandem-MS proteome, correlated with pharmacology and clinical features of envenoming.",
+      "refIds": ["pmid_29215036"]
+    },
+    {
+      "population": "E. c. carinatus",
+      "finding": "First venom gland transcriptome and proteotranscriptomic profile.",
+      "refIds": ["pmc12298760"]
+    },
+    {
+      "population": "Tamil Nadu, Goa, Rajasthan",
+      "finding": "Compositional differences between three Indian populations.",
+      "refIds": ["pmc7322182"]
+    }
+  ],
+  "quantified": [],
+  "antivenom": {
+    "coveredByIds": ["indian_pav"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Indian polyvalent antivenom (IPAV) recognition was poor at low antivenom concentrations.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmc12845857"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "SVMP classes II and III were poorly recognized in all E. c. sochureki venoms, and neutralization of procoagulant activity was poor.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmc12845857"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "Authors call for regionally specific antivenoms.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmc7322182", "pmc12845857"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["Ecarin (prothrombin-activating P-III SVMP)", "Class II/III SVMPs"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_29215036" },
+    { "label": "S2", "refId": "pmc7322182" },
+    { "label": "S3", "refId": "pmc12298760" },
+    { "label": "S4", "refId": "pmc12845857" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 40353", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40353" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

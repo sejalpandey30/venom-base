@@ -1,0 +1,80 @@
+{
+  "id": "d_polylepis",
+  "slug": "d-polylepis",
+  "scientificName": "Dendroaspis polylepis",
+  "commonNames": ["Black mamba"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Dendroaspis",
+    "species": "polylepis",
+    "subspecies": [],
+    "ncbiTaxId": 8618,
+    "whoCategory": "1"
+  },
+  "regions": ["Kenya", "South Africa", "Sub-Saharan Africa"],
+  "primaryVenomTypes": ["neurotoxic", "postsynaptic_neurotoxic", "cardiotoxic"],
+  "toxinFamilyIds": ["Kunitz", "3FTx"],
+  "summary": "A terrestrial mamba of sub-Saharan Africa, regarded as the most dangerous snake in Africa. Venom is predominantly neurotoxic, with fast onset and severe symptoms.",
+  "distribution": {
+    "text": "Endemic to sub-Saharan Africa, from savannas to dense forests. Venom studied from Eastern Africa, Kenya and South Africa.",
+    "refIds": ["pmid_25688917", "petras_2016_jprot"]
+  },
+  "composition": [
+    {
+      "population": "Eastern Africa (proteome)",
+      "finding": "40 proteins and adenosine identified; most abundant are Kunitz-type inhibitors (including dendrotoxins) and α-neurotoxins and other 3FTx.",
+      "refIds": ["pmid_25688917"]
+    },
+    {
+      "population": "Top-down venomics",
+      "finding": "At least 268 protein species in black mamba venom, with a few toxin families dominating.",
+      "refIds": ["petras_2016_jprot"]
+    },
+    {
+      "population": "Nine African venoms",
+      "finding": "Dendroaspis venoms are dominated by three-finger toxins and Kunitz-type proteins.",
+      "refIds": ["redureau_2025_toxins"]
+    },
+    {
+      "population": "Notable toxins",
+      "finding": "Mambalgins, fasciculins and dendrotoxins have therapeutic research interest.",
+      "refIds": ["pmid_41155192"]
+    }
+  ],
+  "quantified": [],
+  "clinical": {
+    "summary": "Rapid onset and severe neurotoxic manifestations.",
+    "symptoms": ["Rapid-onset neurotoxicity", "Severe paralysis"],
+    "onset": "Rapid",
+    "refIds": ["pmid_25688917"],
+    "needsDetail": true
+  },
+  "antivenom": {
+    "coveredByIds": ["saimr_poly"],
+    "hasEffectiveAntivenom": "yes",
+    "notes": [
+      {
+        "text": "Polyspecific antivenoms made in South Africa and India both neutralized the venom, with different potencies.",
+        "antivenomIds": ["saimr_poly"],
+        "refIds": ["pmid_25688917"],
+        "evidenceType": "efficacy"
+      }
+    ]
+  },
+  "notableToxins": ["Dendrotoxins (Kunitz)", "Mambalgins (3FTx)", "Fasciculins (3FTx)"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_25688917" },
+    { "label": "S2", "refId": "petras_2016_jprot" },
+    { "label": "S3", "refId": "redureau_2025_toxins" },
+    { "label": "S4", "refId": "pmid_41155192" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8618", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8618" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

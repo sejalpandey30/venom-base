@@ -1,0 +1,67 @@
+{
+  "id": "p_textilis",
+  "slug": "p-textilis",
+  "scientificName": "Pseudonaja textilis",
+  "commonNames": ["Eastern brown snake"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Pseudonaja",
+    "species": "textilis",
+    "subspecies": [],
+    "ncbiTaxId": 8673,
+    "whoCategory": "1"
+  },
+  "regions": ["Australia"],
+  "primaryVenomTypes": ["procoagulant", "neurotoxic", "nephrotoxic"],
+  "toxinFamilyIds": ["3FTx", "PLA2", "Kunitz", "FXa_FVa", "SVMP", "CTL", "CRISP"],
+  "summary": "The predominant cause of snakebites in mainland Australia. Venom causes defibrination coagulopathy, renal failure and microangiopathic hemolytic anemia.",
+  "distribution": {
+    "text": "Mainland Australia.",
+    "refIds": ["pmid_26079951"]
+  },
+  "composition": [
+    {
+      "population": "Proteome and transcriptome",
+      "finding": "Prothrombinase coagulation factors, textilotoxin PLA2 subunits, 3FTx, Kunitz inhibitor textilinin, SVMP, C-type lectins and CRISPs; a new coagulation factor 5a splice variant found.",
+      "refIds": ["pmid_26079951"]
+    },
+    {
+      "population": "12 individuals",
+      "finding": "Venom variation is high; captivity has limited effect on composition; nearby snakes have more similar profiles.",
+      "refIds": ["pmid_27240975"]
+    },
+    {
+      "population": "Adults vs hatchlings",
+      "finding": "Procoagulant activity is present in adults but absent in hatchlings.",
+      "refIds": ["pmc13700484"]
+    }
+  ],
+  "quantified": [],
+  "antivenom": {
+    "coveredByIds": ["csl_brown"],
+    "hasEffectiveAntivenom": "yes",
+    "notes": [
+      {
+        "text": "Because much antivenom is made from captive animals, the finding that captivity has limited effects on venom composition matters for antivenom production.",
+        "antivenomIds": ["csl_brown"],
+        "refIds": ["pmid_27240975"],
+        "evidenceType": "production"
+      }
+    ]
+  },
+  "notableToxins": ["Pseutarin-C (FXa/FVa prothrombinase)", "Textilotoxin (PLA2)", "Textilinin (Kunitz)"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_26079951" },
+    { "label": "S2", "refId": "pmid_27240975" },
+    { "label": "S3", "refId": "pmc13700484" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8673", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8673" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

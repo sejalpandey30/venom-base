@@ -1,0 +1,1172 @@
+{
+  "date": "2026-12-20",
+  "count": 73,
+  "results": [
+    {
+      "id": "naja_naja_pmc8402536",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8402536",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8402536/",
+      "pmid": "34437429",
+      "pmcid": "PMC8402536",
+      "doi": "10.3390/toxins13080558",
+      "title": "Elucidating the Venom Diversity in Sri Lankan Spectacled Cobra (<i>Naja naja</i>) through <i>De Novo</i> Venom Gland Transcriptomics, Venom Proteomics and Toxicity Neutralization",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_26506536",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/26506536/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/26506536/",
+      "pmid": "26506536",
+      "pmcid": null,
+      "doi": "10.1016/j.jprot.2015.10.007",
+      "title": "A comparative study of venomics of Naja naja from India and Sri Lanka, clinical manifestations and antivenomics of an Indian polyspecific antivenom",
+      "year": 2016,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_31907489",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/31907489/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8075977/",
+      "pmid": "31907489",
+      "pmcid": "PMC8075977",
+      "doi": "10.1038/s41588-019-0559-8",
+      "title": "The Indian cobra reference genome and transcriptome enables comprehensive identification of venom toxins",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "deka_2023_toxins",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://www.mdpi.com/2072-6651/15/4/258",
+      "canonicalUrl": "https://doi.org/10.3390/toxins15040258",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.3390/toxins15040258",
+      "title": "Multilevel Comparison of Indian Naja Venoms and Their Cross-Reactivity with Indian Polyvalent Antivenoms",
+      "year": 2023,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmc7690644",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7690644",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7690644/",
+      "pmid": "33105837",
+      "pmcid": "PMC7690644",
+      "doi": "10.3390/toxins12110669",
+      "title": "Proteomic Investigations of Two Pakistani <i>Naja</i> Snake Venoms Species Unravel the Venom Complexity, Posttranslational Modifications, and Presence of Extracellular Vesicles",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "choudhury_2017_toxicon",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://core.ac.uk/download/127676206.pdf",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/28602829/",
+      "pmid": "28602829",
+      "pmcid": null,
+      "doi": "10.1016/j.toxicon.2017.06.005",
+      "title": "Comparison of proteomic profiles of the venoms of two of the 'Big Four' snakes of India, the Indian cobra (Naja naja) and the common krait (Bungarus caeruleus), and analyses of their toxins",
+      "year": 2017,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "bmcbiol_2024_ontogeny",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://link.springer.com/article/10.1186/s12915-024-01960-8",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11287890/",
+      "pmid": "39075553",
+      "pmcid": "PMC11287890",
+      "doi": "10.1186/s12915-024-01960-8",
+      "title": "From birth to bite: the evolutionary ecology of India's medically most important snake venoms",
+      "year": 2024,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_31002271",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/31002271/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/31002271/",
+      "pmid": "31002271",
+      "pmcid": null,
+      "doi": "10.1080/14789450.2019.1609945",
+      "title": "Quantitative proteomic analysis of venom from Southern India common krait (Bungarus caeruleus) and identification of poorly immunogenic toxins by immune-profiling against commercial antivenom",
+      "year": 2019,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_28476572",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.pubmed.gov/28476572/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/28476572/",
+      "pmid": "28476572",
+      "pmcid": null,
+      "doi": "10.1016/j.jprot.2017.04.018",
+      "title": "Venomics of Bungarus caeruleus (Indian krait): Comparable venom profiles, variable immunoreactivities among specimens from Sri Lanka, India and Pakistan",
+      "year": 2017,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7832344",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7832344",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7832344/",
+      "pmid": "33477742",
+      "pmcid": "PMC7832344",
+      "doi": "10.3390/toxins13010069",
+      "title": "A Wolf in Another Wolf's Clothing: Post-Genomic Regulation Dictates Venom Profiles of Medically-Important Cryptic Kraits in India",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "rashmi_2024_fphar",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://doi.org/10.3389/fphar.2024.1443073",
+      "canonicalUrl": "https://doi.org/10.3389/fphar.2024.1443073",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.3389/fphar.2024.1443073",
+      "title": "Elusive elapids: biogeographic venom variation in Indian kraits and its repercussion on snakebite therapy",
+      "year": 2024,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmid_33995514",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092856",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8092856/",
+      "pmid": "33995514",
+      "pmcid": "PMC8092856",
+      "doi": "10.1590/1678-9199-jvatitd-2020-0177",
+      "title": "Proteomics, toxicity and antivenom neutralization of Sri Lankan and Indian Russell's viper (<i>Daboia russelii</i>) venoms",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7993602",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7993602",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7993602/",
+      "pmid": "33764996",
+      "pmcid": "PMC7993602",
+      "doi": "10.1371/journal.pntd.0009247",
+      "title": "Biogeographic venom variation in Russell's viper (Daboia russelii) and the preclinical inefficacy of antivenom therapy in snakebite hotspots",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "ijms_2025_drusselii",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.mdpi.com/1422-0067/26/19/9734",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12524627/",
+      "pmid": "41096999",
+      "pmcid": "PMC12524627",
+      "doi": "10.3390/ijms26199734",
+      "title": "Comparative Proteomics, Functional Characterization and Immunological Cross-Reactivity Studies on Russell's Viper Venom from Two Distinct Geographical Regions in South India",
+      "year": 2025,
+      "notes": [
+        "Canonical URL updated from https://pubmed.ncbi.nlm.nih.gov/41096999/",
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "archtox_2024_drusselii",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://link.springer.com/10.1007/s00204-024-03849-5",
+      "canonicalUrl": "https://doi.org/10.1007/s00204-024-03849-5",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1007/s00204-024-03849-5",
+      "title": "Proteomic diversity of Russell's viper venom: exploring PLA2 isoforms, pharmacological effects, and inhibitory approaches",
+      "year": 2024,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmid_29215036",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/29215036/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5719401/",
+      "pmid": "29215036",
+      "pmcid": "PMC5719401",
+      "doi": "10.1038/s41598-017-17227-y",
+      "title": "Proteomics and antivenomics of Echis carinatus carinatus venom: Correlation with pharmacological properties and pathophysiology of envenomation",
+      "year": 2017,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7322182",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7322182",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7322182/",
+      "pmid": "32613195",
+      "pmcid": "PMC7322182",
+      "doi": "10.1016/j.toxcx.2020.100048",
+      "title": "Comparative proteomics of geographically distinct saw-scaled viper (&lt;i&gt;Echis carinatus&lt;/i&gt;) venoms from India",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc12298760",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12298760/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12298760/",
+      "pmid": "40711164",
+      "pmcid": "PMC12298760",
+      "doi": "10.3390/toxins17070353",
+      "title": "Explaining &lt;i&gt;Echis&lt;/i&gt;: Proteotranscriptomic Profiling of &lt;i&gt;Echis carinatus carinatus&lt;/i&gt; Venom",
+      "year": 2025,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc12845857",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12845857/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845857/",
+      "pmid": "41591200",
+      "pmcid": "PMC12845857",
+      "doi": "10.3390/toxins18010054",
+      "title": "The Venom Proteome and Immunorecognition Profile of Clinically Important &lt;i&gt;Echis carinatus sochureki&lt;/i&gt; from Northwestern India Underscores the Need for Regionally Specific Antivenoms",
+      "year": 2026,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_24297900",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/24297900/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/24297900/",
+      "pmid": "24297900",
+      "pmcid": "PMC3870661",
+      "doi": "10.1073/pnas.1314702110",
+      "title": "The king cobra genome reveals dynamic gene evolution and adaptation in the snake venom system",
+      "year": 2013,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc4566206",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4566206/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4566206/",
+      "pmid": "26358635",
+      "pmcid": "PMC4566206",
+      "doi": "10.1186/s12864-015-1828-2",
+      "title": "Venom-gland transcriptome and venom proteome of the Malaysian king cobra (Ophiophagus hannah)",
+      "year": 2015,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "scielo_ohannah_jvatitd",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.scielo.br/j/jvatitd/a/tnKHcGZwX545Py4xBNDR7Wt/?lang=en",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8733962/",
+      "pmid": "35069710",
+      "pmcid": "PMC8733962",
+      "doi": "10.1590/1678-9199-jvatitd-2021-0051",
+      "title": "King Cobra and snakebite envenomation: on the natural history, human-snake relationship and medical importance of <i>Ophiophagus hannah</i>",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "venomzone_ohannah",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "http",
+      "originalUrl": "https://venomzone.expasy.org/1796",
+      "canonicalUrl": "https://venomzone.expasy.org/1796",
+      "pmid": null,
+      "pmcid": null,
+      "doi": null,
+      "notes": [
+        "HTTP 200 reachable"
+      ]
+    },
+    {
+      "id": "pmid_25771242",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/25771242/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/25771242/",
+      "pmid": "25771242",
+      "pmcid": null,
+      "doi": "10.1016/j.toxicon.2015.03.001",
+      "title": "Snake venomics of monocled cobra (Naja kaouthia) and investigation of human IgG response against venom toxins",
+      "year": 2015,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "peerj_3142",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://peerj.com/articles/3142",
+      "canonicalUrl": "https://doi.org/10.7717/peerj.3142",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.7717/peerj.3142",
+      "title": "Comparative venom gland transcriptomics of<i>Naja kaouthia</i>(monocled cobra) from Malaysia and Thailand: elucidating geographical venom variation and insights into sequence novelty",
+      "year": 2017,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "dst_nkaouthia_news",
+      "status": "secondary",
+      "httpStatus": 200,
+      "source": "http",
+      "originalUrl": "https://dst.gov.in/region-specific-antivenoms-can-improve-treatment-monocled-cobra-bites",
+      "canonicalUrl": "https://dst.gov.in/region-specific-antivenoms-can-improve-treatment-monocled-cobra-bites",
+      "pmid": null,
+      "pmcid": null,
+      "doi": null,
+      "notes": [
+        "HTTP 200 reachable"
+      ]
+    },
+    {
+      "id": "pmid_25688917",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.pubmed.gov/25688917/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/25688917/",
+      "pmid": "25688917",
+      "pmcid": null,
+      "doi": "10.1016/j.jprot.2015.02.002",
+      "title": "Unveiling the nature of black mamba (Dendroaspis polylepis) venom through venomics and antivenom immunoprofiling: Identification of key toxin targets for antivenom development",
+      "year": 2015,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "petras_2016_jprot",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://archive.lstmed.ac.uk/5991",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/27318176/",
+      "pmid": "27318176",
+      "pmcid": null,
+      "doi": "10.1016/j.jprot.2016.06.018",
+      "title": "Top-down venomics of the East African green mamba, Dendroaspis angusticeps, and the black mamba, Dendroaspis polylepis, highlight the complexity of their toxin arsenals",
+      "year": 2016,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "redureau_2025_toxins",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://doi.org/10.3390/toxins17050243",
+      "canonicalUrl": "https://doi.org/10.3390/toxins17050243",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.3390/toxins17050243",
+      "title": "Dual Proteomics Strategies to Dissect and Quantify the Components of Nine Medically Important African Snake Venoms",
+      "year": 2025,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmid_41155192",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/41155192/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12564739/",
+      "pmid": "41155192",
+      "pmcid": "PMC12564739",
+      "doi": "10.3390/ijms26209895",
+      "title": "Therapeutic Promise and Biotechnological Prospects of &lt;i&gt;Dendroaspis polylepis&lt;/i&gt; Venom Proteins: Mambalgins, Fasciculins, and Dendrotoxins",
+      "year": 2025,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_36508672",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/36508672/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907073/",
+      "pmid": "36508672",
+      "pmcid": "PMC9907073",
+      "doi": "10.1073/pnas.2214880119",
+      "title": "A novel broad spectrum venom metalloproteinase autoinhibitor in the rattlesnake <i>Crotalus atrox</i> evolved via a shift in paralog function",
+      "year": 2022,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_32366667",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/32366667/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245079/",
+      "pmid": "32366667",
+      "pmcid": "PMC7245079",
+      "doi": "10.1073/pnas.1920011117",
+      "title": "The origin and diversification of a novel protein family in venomous snakes",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc12225875",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12225875/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12225875/",
+      "pmid": "40608791",
+      "pmcid": "PMC12225875",
+      "doi": "10.1371/journal.pone.0319316",
+      "title": "Loss of a major venom toxin gene in a Western Diamondback rattlesnake population",
+      "year": 2025,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc8066378",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066378",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8066378/",
+      "pmid": "33807363",
+      "pmcid": "PMC8066378",
+      "doi": "10.3390/toxins13040254",
+      "title": "Examination of the Efficacy and Cross-Reactivity of a Novel Polyclonal Antibody Targeting the Disintegrin Domain in SVMPs to Neutralize Snake Venom",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_18557640",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/18557640/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/18557640/",
+      "pmid": "18557640",
+      "pmcid": null,
+      "doi": "10.1021/pr800332p",
+      "title": "Snake venomics of the lancehead pitviper Bothrops asper: geographic, individual, and ontogenetic variations",
+      "year": 2008,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_19539636",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/19539636/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/19539636/",
+      "pmid": "19539636",
+      "pmcid": null,
+      "doi": "10.1016/j.toxicon.2009.06.011",
+      "title": "Studies on the venom proteome of Bothrops asper: perspectives and applications",
+      "year": 2009,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7877754",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7877754",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7877754/",
+      "pmid": "33524033",
+      "pmcid": "PMC7877754",
+      "doi": "10.1371/journal.pntd.0009073",
+      "title": "Antivenomics and in vivo preclinical efficacy of six Latin American antivenoms towards south-western Colombian Bothrops asper lineage venoms",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "gutierrez_2010_jpr",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://doi.org/10.1021/pr9009518",
+      "canonicalUrl": "https://doi.org/10.1021/pr9009518",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1021/pr9009518",
+      "title": "Impact of Regional Variation in <i>Bothrops asper</i> Snake Venom on the Design of Antivenoms: Integrating Antivenomics and Neutralization Approaches",
+      "year": 2009,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmc11524477",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11524477/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11524477/",
+      "pmid": "39423239",
+      "pmcid": "PMC11524477",
+      "doi": "10.1371/journal.pntd.0012570",
+      "title": "Intraspecific venom variation in the medically important puff adder (Bitis arietans): Comparative venom gland transcriptomics, in vitro venom activity and immunological recognition by antivenom",
+      "year": 2024,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "dingwoke_2021_bbrep",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://doi.org/10.1016/j.bbrep.2021.101164",
+      "canonicalUrl": "https://doi.org/10.1016/j.bbrep.2021.101164",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1016/j.bbrep.2021.101164",
+      "title": "Venom proteomic analysis of medically important Nigerian viper Echis ocellatus and Bitis arietans snake species",
+      "year": 2021,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmc4052254",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4052254/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4052254/",
+      "pmid": "24854547",
+      "pmcid": "PMC4052254",
+      "doi": "10.3390/toxins6051586",
+      "title": "In vitro toxic effects of puff adder (Bitis arietans) venom, and their neutralization by antivenom",
+      "year": 2014,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc4340965",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4340965/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4340965/",
+      "pmid": "25643358",
+      "pmcid": "PMC4340965",
+      "doi": "10.1371/journal.pntd.0003419",
+      "title": "African adders: partial characterization of snake venoms from three Bitis species of medical importance and their neutralization by experimental equine antivenoms",
+      "year": 2015,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "dingwoke_2021_toxicon",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://doi.org/10.1016/j.toxicon.2021.03.014",
+      "canonicalUrl": "https://doi.org/10.1016/j.toxicon.2021.03.014",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1016/j.toxicon.2021.03.014",
+      "title": "Proteomic analysis of three medically important Nigerian Naja (Naja haje, Naja katiensis and Naja nigricollis) snake venoms",
+      "year": 2021,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmid_21171584",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/21171584/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/21171584/",
+      "pmid": "21171584",
+      "pmcid": null,
+      "doi": "10.1021/pr101040f",
+      "title": "Snake venomics of African spitting cobras: toxin composition and assessment of congeneric cross-reactivity of the pan-African EchiTAb-Plus-ICP antivenom by antivenomics and neutralization approaches",
+      "year": 2011,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "kazandjian_nnigricollis",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://doaj.org/article/db8d99bd5e744e5c9a2b7c1cbd303297",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8070528/",
+      "pmid": "33924683",
+      "pmcid": "PMC8070528",
+      "doi": "10.3390/diagnostics11040693",
+      "title": "Interstitial Score and Concentrations of IL-4R\u03b1, PAR-2, and MMP-7 in Bronchoalveolar Lavage Fluid Could Be Useful Markers for Distinguishing Idiopathic Interstitial Pneumonias",
+      "year": 2021,
+      "notes": [
+        "Canonical URL updated from https://pubmed.ncbi.nlm.nih.gov/33924683/",
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "oh_2021_bmulticinctus",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://eprints.um.edu.my/26613",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/33910092/",
+      "pmid": "33910092",
+      "pmcid": null,
+      "doi": "10.1016/j.cbpc.2021.109063",
+      "title": "Proteomics and neutralization of Bungarus multicinctus (Many-banded Krait) venom: Intra-specific comparisons between specimens from China and Taiwan",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7728252",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7728252/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728252/",
+      "pmid": "33253321",
+      "pmcid": "PMC7728252",
+      "doi": "10.1371/journal.pntd.0008873",
+      "title": "Immunoreactivity and neutralization study of Chinese Bungarus multicinctus antivenin and lab-prepared anti-bungarotoxin antisera towards purified bungarotoxins and snake venoms",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc12567702",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12567702/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567702/",
+      "pmid": "41150189",
+      "pmcid": "PMC12567702",
+      "doi": "10.3390/toxins17100488",
+      "title": "Exploring the Venom Diversity of Australian Taipans: Comparative Characterization of &lt;i&gt;Oxyuranus microlepidotus&lt;/i&gt; and &lt;i&gt;Oxyuranus scutellatus&lt;/i&gt;",
+      "year": 2025,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7472000",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7472000",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7472000/",
+      "pmid": "32751571",
+      "pmcid": "PMC7472000",
+      "doi": "10.3390/toxins12080485",
+      "title": "Intra-Specific Venom Variation in the Australian Coastal Taipan <i>Oxyuranus scutellatus</i>",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_25157124",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/25157124",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/25157124/",
+      "pmid": "25157124",
+      "pmcid": "PMC4228881",
+      "doi": "10.4269/ajtmh.14-0333",
+      "title": "Antivenomic characterization of two antivenoms against the venom of the taipan, Oxyuranus scutellatus, from Papua New Guinea and Australia",
+      "year": 2014,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_26079951",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://doi.org/10.1016/j.toxicon.2015.06.005",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/26079951/",
+      "pmid": "26079951",
+      "pmcid": null,
+      "doi": "10.1016/j.toxicon.2015.06.005",
+      "title": "Venomics of the Australian eastern brown snake (Pseudonaja textilis): Detection of new venom proteins and splicing variants",
+      "year": 2015,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_27240975",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pubmed/27240975",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/27240975/",
+      "pmid": "27240975",
+      "pmcid": null,
+      "doi": "10.1016/j.jprot.2016.05.027",
+      "title": "Proteomic comparisons of venoms of long-term captive and recently wild-caught Eastern brown snakes (Pseudonaja textilis) indicate venom does not change due to captivity",
+      "year": 2016,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc13700484",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700484/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700484/",
+      "pmid": "42928320",
+      "pmcid": "PMC13700484",
+      "doi": "10.1186/s12915-026-02699-0",
+      "title": "A developmental shift in venom toxin expression underpins a major prey switch in Australian brown snakes",
+      "year": 2026,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7449379",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7449379",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7449379/",
+      "pmid": "32922444",
+      "pmcid": "PMC7449379",
+      "doi": "10.1590/1678-9199-jvatitd-2020-0016",
+      "title": "Geographic variation of individual venom profile of <i>Crotalus durissus</i> snakes",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7187639",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7187639/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7187639/",
+      "pmid": "32362925",
+      "pmcid": "PMC7187639",
+      "doi": "10.1590/1678-9199-jvatitd-2019-0053",
+      "title": "Crotamine in <i>Crotalus durissus</i>: distribution according to subspecies and geographic origin, in captivity or nature",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc5427561",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427561",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427561/",
+      "pmid": "28507562",
+      "pmcid": "PMC5427561",
+      "doi": "10.1186/s40409-017-0118-7",
+      "title": "Antivenomics as a tool to improve the neutralizing capacity of the crotalic antivenom: a study with crotamine",
+      "year": 2017,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "cdurissus_ruruima_2025",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "crossref:doi",
+      "originalUrl": "https://doi.org/10.1371/journal.pntd.0013296",
+      "canonicalUrl": "https://doi.org/10.1371/journal.pntd.0013296",
+      "pmid": null,
+      "pmcid": null,
+      "doi": "10.1371/journal.pntd.0013296",
+      "title": "Phenotypic dichotomy in Crotalus durissus ruruima venom and potential consequences for clinical management of snakebite envenomations",
+      "year": 2025,
+      "notes": [
+        "Verified via Crossref DOI"
+      ]
+    },
+    {
+      "id": "pmc3302817",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3302817/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302817/",
+      "pmid": "22428077",
+      "pmcid": "PMC3302817",
+      "doi": "10.1371/journal.pntd.0001554",
+      "title": "A transcriptomic view of the proteome variability of newborn and adult Bothrops jararaca snake venoms",
+      "year": 2012,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc7179968",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7179968",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7179968/",
+      "pmid": "32362928",
+      "pmcid": "PMC7179968",
+      "doi": "10.1590/1678-9199-jvatitd-2019-0103",
+      "title": "Venomics and antivenomics of the poorly studied Brazil's lancehead, <i>Bothrops brazili</i> (Hoge, 1954), from the Brazilian State of Par\u00e1",
+      "year": 2020,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc8191990",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8191990",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8191990/",
+      "pmid": "34111213",
+      "pmcid": "PMC8191990",
+      "doi": "10.1371/journal.pone.0253050",
+      "title": "From birth to adulthood: An analysis of the Brazilian lancehead (Bothrops moojeni) venom at different life stages",
+      "year": 2021,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc6266455",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6266455/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6266455/",
+      "pmid": "30373186",
+      "pmcid": "PMC6266455",
+      "doi": "10.3390/toxins10110434",
+      "title": "Proteomic Characterization of Two Medically Important Malaysian Snake Venoms, <i>Calloselasma rhodostoma</i> (Malayan Pit Viper) and <i>Ophiophagus hannah</i> (King Cobra)",
+      "year": 2018,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "tang_2019_crhodostoma",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://eprints.um.edu.my/23282/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/31445097/",
+      "pmid": "31445097",
+      "pmcid": null,
+      "doi": "10.1016/j.jaci.2019.07.046",
+      "title": "Deriving individual threshold doses from clinical food challenge data for population risk assessment of food allergens",
+      "year": 2019,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc12737782",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12737782/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737782/",
+      "pmid": "41441570",
+      "pmcid": "PMC12737782",
+      "doi": "10.3390/tropicalmed10120331",
+      "title": "Molecular Mechanisms of Efficacy Variation in Antivenoms: Insights from a Malayan Pit Viper (&lt;i&gt;Calloselasma rhodostoma&lt;/i&gt;) Bite in Vietnam",
+      "year": 2025,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_26047715",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/26047715/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/26047715/",
+      "pmid": "26047715",
+      "pmcid": null,
+      "doi": "10.1016/j.jprot.2015.05.035",
+      "title": "Venomics of the beaked sea snake, Hydrophis schistosus: A minimalist toxin arsenal and its cross-neutralization by heterologous antivenoms",
+      "year": 2015,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc4848613",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4848613",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4848613/",
+      "pmid": "27023606",
+      "pmcid": "PMC4848613",
+      "doi": "10.3390/toxins8040086",
+      "title": "Neutralization of the Principal Toxins from the Venoms of Thai Naja kaouthia and Malaysian Hydrophis schistosus: Insights into Toxin-Specific Neutralization by Two Different Antivenoms",
+      "year": 2016,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc4344642",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4344642/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4344642/",
+      "pmid": "25690691",
+      "pmcid": "PMC4344642",
+      "doi": "10.3390/toxins7020572",
+      "title": "Antivenom cross-neutralization of the venoms of Hydrophis schistosus and Hydrophis curtus, two common sea snakes in Malaysian waters",
+      "year": 2015,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "eocellatus_jprot_71",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://archive.lstmed.ac.uk/402",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/19026773/",
+      "pmid": "19026773",
+      "pmcid": null,
+      "doi": "10.1016/j.jprot.2008.10.003",
+      "title": "Combined snake venomics and venom gland transcriptomic analysis of the ocellated carpet viper, Echis ocellatus",
+      "year": 2009,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc2877433",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2877433",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/20519622/",
+      "pmid": "20519622",
+      "pmcid": "PMC2877433",
+      "doi": "10.4269/ajtmh.2010.09-0733",
+      "title": "Antivenomic assessment of the immunological reactivity of EchiTAb-Plus-ICP, an antivenom for the treatment of snakebite envenoming in sub-Saharan Africa",
+      "year": 2010,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc1472699",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1472699/",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1472699/",
+      "pmid": "16737347",
+      "pmcid": "PMC1472699",
+      "doi": "10.1371/journal.pmed.0030184",
+      "title": "Bioinformatics and multiepitope DNA immunization to design rational snake antivenom",
+      "year": 2006,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc10253985",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10253985",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10253985/",
+      "pmid": "37298463",
+      "pmcid": "PMC10253985",
+      "doi": "10.3390/ijms24119516",
+      "title": "Fangs in the Ghats: Preclinical Insights into the Medical Importance of Pit Vipers from the Western Ghats",
+      "year": 2023,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc9037957",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9037957",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9037957/",
+      "pmid": "35344557",
+      "pmcid": "PMC9037957",
+      "doi": "10.1371/journal.pntd.0010292",
+      "title": "A comparative cross-reactivity and paraspecific neutralization study on Hypnale hypnale, Echis carinatus, and Daboia russelii monovalent and therapeutic polyvalent anti-venoms",
+      "year": 2022,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmid_29990557",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://katalog.lib.cas.cz/KNAV/EdsRecord/cmedm,29990557",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/29990557/",
+      "pmid": "29990557",
+      "pmcid": null,
+      "doi": "10.1016/j.ijbiomac.2018.07.016",
+      "title": "Mass spectrometry-assisted venom profiling of Hypnale hypnale found in the Western Ghats of India incorporating de novo sequencing approaches",
+      "year": 2018,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    },
+    {
+      "id": "pmc4062887",
+      "status": "verified",
+      "httpStatus": 200,
+      "source": "europepmc:pmid",
+      "originalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4062887",
+      "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4062887/",
+      "pmid": "24948957",
+      "pmcid": "PMC4062887",
+      "doi": "10.1186/1678-9199-20-24",
+      "title": "Hump-nosed viper bite: an important but under-recognized cause of systemic envenoming",
+      "year": 2014,
+      "notes": [
+        "Verified via europepmc:pmid"
+      ]
+    }
+  ]
+}

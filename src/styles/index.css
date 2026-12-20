@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f4f6f5;
+  --surface: #ffffff;
+  --surface-alt: #eef2f0;
+  --bar: #ffffff;
+  --ink: #14201b;
+  --mute: #53645c;
+  --line: #dbe2de;
+  --acc: #0f6e56;
+  --acc-hover: #0b5744;
+  --acc2: #e5f3ee;
+  --acc-ink: #ffffff;
+  --warn: #7a4f00;
+  --warn-bg: #fff4d8;
+  --danger: #9f1d28;
+  --danger-bg: #fdebec;
+  --info: #224d96;
+  --info-bg: #e8eef9;
+  --el: #2b5cb0;
+  --el-bg: #e6eefb;
+  --vi: #9a4a12;
+  --vi-bg: #fdeedd;
+  --mark: #fff0a3;
+  --neuro: #2b5cb0;
+  --neuro-bg: #e6eefb;
+  --hemo: #9f1d28;
+  --hemo-bg: #fdebec;
+  --cyto: #9a4a12;
+  --cyto-bg: #fdeedd;
+  --myo: #6b3ea8;
+  --myo-bg: #f1eafa;
+  --nephro: #0d6e78;
+  --nephro-bg: #e3f4f6;
+  --shadow-sm: 0 1px 2px rgba(20, 32, 27, 0.05);
+  --shadow-md: 0 4px 16px rgba(20, 32, 27, 0.07);
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0e1412;
+  --surface: #151d1a;
+  --surface-alt: #1b2521;
+  --bar: #121917;
+  --ink: #e8efeb;
+  --mute: #95a79f;
+  --line: #27332e;
+  --acc: #5fd0a6;
+  --acc-hover: #7addb8;
+  --acc2: #1a2d26;
+  --acc-ink: #05130d;
+  --warn: #f0c168;
+  --warn-bg: #322710;
+  --danger: #f58a93;
+  --danger-bg: #35181c;
+  --info: #8db4f2;
+  --info-bg: #182740;
+  --el: #8db4f2;
+  --el-bg: #182740;
+  --vi: #f0b27a;
+  --vi-bg: #362412;
+  --mark: #5d4c0e;
+  --neuro: #8db4f2;
+  --neuro-bg: #182740;
+  --hemo: #f58a93;
+  --hemo-bg: #35181c;
+  --cyto: #f0b27a;
+  --cyto-bg: #362412;
+  --myo: #c4a3f5;
+  --myo-bg: #291c3d;
+  --nephro: #72d2dc;
+  --nephro-bg: #132c30;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1412;
+    --surface: #151d1a;
+    --surface-alt: #1b2521;
+    --bar: #121917;
+    --ink: #e8efeb;
+    --mute: #95a79f;
+    --line: #27332e;
+    --acc: #5fd0a6;
+    --acc-hover: #7addb8;
+    --acc2: #1a2d26;
+    --acc-ink: #05130d;
+    --warn: #f0c168;
+    --warn-bg: #322710;
+    --danger: #f58a93;
+    --danger-bg: #35181c;
+    --info: #8db4f2;
+    --info-bg: #182740;
+    --el: #8db4f2;
+    --el-bg: #182740;
+    --vi: #f0b27a;
+    --vi-bg: #362412;
+    --mark: #5d4c0e;
+    --neuro: #8db4f2;
+    --neuro-bg: #182740;
+    --hemo: #f58a93;
+    --hemo-bg: #35181c;
+    --cyto: #f0b27a;
+    --cyto-bg: #362412;
+    --myo: #c4a3f5;
+    --myo-bg: #291c3d;
+    --nephro: #72d2dc;
+    --nephro-bg: #132c30;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--acc);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 2px;
+}
+
+mark {
+  background: var(--mark);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.kb-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.kb-surface {
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.kb-input {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  border-radius: 8px;
+}
+
+.kb-input::placeholder {
+  color: var(--mute);
+}
+
+.kb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.kb-btn:hover {
+  border-color: var(--acc);
+  background: var(--acc2);
+}
+
+.kb-btn-primary {
+  background: var(--acc);
+  border-color: var(--acc);
+  color: var(--acc-ink);
+}
+
+.kb-btn-primary:hover {
+  background: var(--acc-hover);
+  border-color: var(--acc-hover);
+}
+
+.kb-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--acc2);
+  color: var(--acc);
+  white-space: nowrap;
+}
+
+.kb-tag-plain {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--mute);
+}
+
+.kb-tag-elapidae {
+  background: var(--el-bg);
+  color: var(--el);
+}
+
+.kb-tag-viperidae {
+  background: var(--vi-bg);
+  color: var(--vi);
+}
+
+.kb-tag-neuro {
+  background: var(--neuro-bg);
+  color: var(--neuro);
+}
+
+.kb-tag-hemo {
+  background: var(--hemo-bg);
+  color: var(--hemo);
+}
+
+.kb-tag-cyto {
+  background: var(--cyto-bg);
+  color: var(--cyto);
+}
+
+.kb-tag-myo {
+  background: var(--myo-bg);
+  color: var(--myo);
+}
+
+.kb-tag-nephro {
+  background: var(--nephro-bg);
+  color: var(--nephro);
+}
+
+.kb-tag-warn {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+.kb-tag-danger {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.kb-tag-info {
+  background: var(--info-bg);
+  color: var(--info);
+}
+
+@media (max-width: 768px) {
+  .kb-hide-mobile {
+    display: none;
+  }
+}

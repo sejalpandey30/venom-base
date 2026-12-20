@@ -1,0 +1,67 @@
+{
+  "id": "b_multicinctus",
+  "slug": "b-multicinctus",
+  "scientificName": "Bungarus multicinctus",
+  "commonNames": ["Many-banded krait"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Bungarus",
+    "species": "multicinctus",
+    "subspecies": [],
+    "ncbiTaxId": 8616,
+    "whoCategory": "1"
+  },
+  "regions": ["China", "Taiwan", "Southeast Asia"],
+  "primaryVenomTypes": ["neurotoxic", "presynaptic_neurotoxic", "postsynaptic_neurotoxic"],
+  "toxinFamilyIds": ["3FTx", "PLA2", "Kunitz"],
+  "summary": "A medically important krait of East Asia, the deadliest snake in China by lethality of bite. Its lethal neurotoxins are the bungarotoxins.",
+  "distribution": {
+    "text": "South China, Myanmar, Laos, northern Vietnam and Thailand; also Taiwan.",
+    "refIds": ["oh_2021_bmulticinctus"]
+  },
+  "composition": [
+    {
+      "population": "China and Taiwan",
+      "finding": "More than 90% of venom proteins are 3FTx (including α-neurotoxins) and PLA2 (including β-bungarotoxins).",
+      "refIds": ["oh_2021_bmulticinctus"]
+    },
+    {
+      "population": "Toxins",
+      "finding": "Four lethal neurotoxic components: α-, β-, γ- and κ-bungarotoxin; β-bungarotoxin joins a PLA2 subunit to a Kunitz-type subunit and acts presynaptically.",
+      "refIds": ["pmc7728252"]
+    }
+  ],
+  "quantified": [],
+  "antivenom": {
+    "coveredByIds": ["china_bm_mono", "taiwan_neuro_biv"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "China's monovalent antivenom and Taiwan's Neuro bivalent antivenom both reacted with both venoms; the monovalent product appeared more potent, likely due to its species specificity.",
+        "antivenomIds": ["china_bm_mono", "taiwan_neuro_biv"],
+        "refIds": ["oh_2021_bmulticinctus"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "The Chinese antivenin strongly recognized large venom fractions but only weakly recognized α- and γ-bungarotoxins.",
+        "antivenomIds": ["china_bm_mono"],
+        "refIds": ["pmc7728252"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["α-bungarotoxin", "β-bungarotoxin (PLA2 + Kunitz)", "γ-bungarotoxin", "κ-bungarotoxin"],
+  "paperRefs": [
+    { "label": "S1", "refId": "oh_2021_bmulticinctus" },
+    { "label": "S2", "refId": "pmc7728252" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8616", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8616" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

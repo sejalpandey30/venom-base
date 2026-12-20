@@ -1,0 +1,69 @@
+{
+  "id": "c_rhodostoma",
+  "slug": "c-rhodostoma",
+  "scientificName": "Calloselasma rhodostoma",
+  "commonNames": ["Malayan pit viper"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Crotalinae",
+    "genus": "Calloselasma",
+    "species": "rhodostoma",
+    "subspecies": [],
+    "ncbiTaxId": 8717,
+    "whoCategory": "1"
+  },
+  "regions": ["Malaysia", "Thailand", "Indonesia", "Vietnam"],
+  "primaryVenomTypes": ["hemotoxic", "anticoagulant", "cytotoxic"],
+  "toxinFamilyIds": ["SVMP", "SVSP", "PLA2"],
+  "summary": "The commonest cause of snakebite in Malaysia and Thailand. Envenoming brings hemorrhage, consumptive coagulopathy, thrombocytopenia and local necrosis; the serine protease ancrod was developed from its venom.",
+  "distribution": {
+    "text": "Widely distributed in Southeast Asia; venoms compared from Malaysia, Indonesia, Thailand and Vietnam.",
+    "refIds": ["tang_2019_crhodostoma", "pmc6266455"]
+  },
+  "composition": [
+    {
+      "population": "Malaysia",
+      "finding": "114 proteins from 15 toxin families identified.",
+      "refIds": ["pmc6266455"]
+    },
+    {
+      "population": "Four regions",
+      "finding": "SDS-PAGE patterns were similar with minor variations; compositional differences partly explain differences in antivenom immunoreactivity.",
+      "refIds": ["tang_2019_crhodostoma"]
+    }
+  ],
+  "quantified": [],
+  "antivenom": {
+    "coveredByIds": ["qsmi_c_rhodostoma"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Thai C. rhodostoma monovalent antivenom was tested against venoms from the four regions.",
+        "antivenomIds": ["qsmi_c_rhodostoma"],
+        "refIds": ["tang_2019_crhodostoma"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "A Vietnamese bite case shows the limits of non-region-specific antivenom and of delayed administration (given 33 and 39 hours after the bite).",
+        "antivenomIds": ["qsmi_c_rhodostoma"],
+        "refIds": ["pmc12737782"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["Ancrod (thrombin-like SVSP)", "Rhodostomin (disintegrin)"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmc6266455" },
+    { "label": "S2", "refId": "tang_2019_crhodostoma" },
+    { "label": "S3", "refId": "pmc12737782" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8717", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8717" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

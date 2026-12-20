@@ -1,0 +1,189 @@
+[
+  {
+    "id": "indian_pav",
+    "name": "Indian Polyvalent Antivenom (e.g., VINS / Bharat Serums)",
+    "manufacturer": "Multiple Indian manufacturers (VINS Bioproducts, Bharat Serums, etc.)",
+    "country": "India",
+    "regionsServed": ["India", "Sri Lanka", "Nepal", "Bangladesh"],
+    "valence": "polyvalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["naja_naja", "b_caeruleus", "d_russelii", "e_carinatus"],
+    "notes": "Raised against the Big Four venoms sourced primarily from southern India (Irula Cooperative). Known regional neutralization gaps for North/Northeast Indian Naja, B. caeruleus, D. russelii, E. c. sochureki, and no coverage for Hypnale hypnale."
+  },
+  {
+    "id": "saimr_poly",
+    "name": "SAIMR Polyvalent Snake Antivenom",
+    "manufacturer": "South African Vaccine Producers (SAVP)",
+    "country": "South Africa",
+    "regionsServed": ["Sub-Saharan Africa", "South Africa"],
+    "valence": "polyvalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["d_polylepis", "b_arietans"],
+    "notes": "Covers major African elapids (mambas, cobras) and vipers (Bitis spp.). High efficacy against Dendroaspis polylepis and Bitis arietans."
+  },
+  {
+    "id": "echitab_plus_icp",
+    "name": "EchiTAb-Plus-ICP",
+    "manufacturer": "Instituto Clodomiro Picado (ICP)",
+    "country": "Costa Rica",
+    "regionsServed": ["West Africa", "Nigeria", "Sub-Saharan Africa"],
+    "valence": "polyvalent",
+    "antibodyFormat": "IgG",
+    "immunizingSpeciesIds": ["e_ocellatus", "b_arietans", "n_nigricollis"],
+    "notes": "Formulated from Nigerian Echis ocellatus, Bitis arietans, and Naja nigricollis venoms. Broad cross-reactivity against Echis and Bitis spp., variable lethality neutralization across non-immunizing African spitting cobras."
+  },
+  {
+    "id": "crofab",
+    "name": "CroFab (Crotalidae Polyvalent Immune Fab)",
+    "manufacturer": "BTG Specialty Pharmaceuticals",
+    "country": "United States",
+    "regionsServed": ["North America"],
+    "valence": "polyvalent",
+    "antibodyFormat": "Fab",
+    "immunizingSpeciesIds": ["c_atrox"],
+    "notes": "Ovine Fab raised against Crotalus scutulatus, Agkistrodon piscivorus, C. adamanteus, and C. atrox."
+  },
+  {
+    "id": "anavip",
+    "name": "Anavip (Crotalidae Immune F(ab')2 Equine)",
+    "manufacturer": "Instituto Bioclon / Rare Disease Therapeutics",
+    "country": "Mexico / United States",
+    "regionsServed": ["North America"],
+    "valence": "polyvalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["b_asper", "c_durissus"],
+    "notes": "Equine F(ab')2 raised against Bothrops asper and Crotalus durissus venoms; approved for North American pit viper envenoming."
+  },
+  {
+    "id": "icp_poly_cr",
+    "name": "Polivalente ICP (Costa Rica)",
+    "manufacturer": "Instituto Clodomiro Picado (ICP)",
+    "country": "Costa Rica",
+    "regionsServed": ["Central America", "Costa Rica", "Colombia"],
+    "valence": "polyvalent",
+    "antibodyFormat": "IgG",
+    "immunizingSpeciesIds": ["b_asper"],
+    "notes": "Covers Central American pit vipers including Bothrops asper; Caribbean-population immunogen neutralizes Pacific-population venom effectively."
+  },
+  {
+    "id": "ins_col_probiol",
+    "name": "INS-COL / PROBIOL Polyvalent Antivenoms",
+    "manufacturer": "INS Colombia / Laboratorios Probiol",
+    "country": "Colombia",
+    "regionsServed": ["Colombia", "South America"],
+    "valence": "polyvalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["b_asper"],
+    "notes": "Colombian polyvalent antivenoms tested preclinically against SW Colombian Bothrops asper lineages."
+  },
+  {
+    "id": "butantan_anticrotalic",
+    "name": "Butantan Anticrotalic Serum (Soros Anticrotálico)",
+    "manufacturer": "Instituto Butantan",
+    "country": "Brazil",
+    "regionsServed": ["Brazil", "South America"],
+    "valence": "monovalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["c_durissus"],
+    "notes": "Produced from C. d. terrificus and C. d. collilineatus venoms (50/50); limited efficacy against hemorrhagic Type I C. d. ruruima venom."
+  },
+  {
+    "id": "butantan_antibothropic",
+    "name": "Butantan Pentabothropic Antivenom (Soro Antibotrópico)",
+    "manufacturer": "Instituto Butantan",
+    "country": "Brazil",
+    "regionsServed": ["Brazil"],
+    "valence": "polyvalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["b_jararaca"],
+    "notes": "Uses adult B. jararaca as a primary immunogen and potency reference; less effective against newborn B. jararaca venom."
+  },
+  {
+    "id": "qsmi_n_kaouthia",
+    "name": "Thai Monocled Cobra Antivenom (QSMI)",
+    "manufacturer": "Queen Saovabha Memorial Institute (Thai Red Cross)",
+    "country": "Thailand",
+    "regionsServed": ["Thailand", "Southeast Asia"],
+    "valence": "monovalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["n_kaouthia"],
+    "notes": "Monovalent against Thai N. kaouthia; partial cross-neutralization of N. sumatrana; poor cross-neutralization of Ophiophagus hannah."
+  },
+  {
+    "id": "qsmi_neuro_poly",
+    "name": "Thai Neuro Polyvalent Antivenom (QSMI)",
+    "manufacturer": "Queen Saovabha Memorial Institute (Thai Red Cross)",
+    "country": "Thailand",
+    "regionsServed": ["Thailand", "Southeast Asia"],
+    "valence": "polyvalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["o_hannah", "n_kaouthia"],
+    "notes": "Covers major Thai neurotoxic elapids (including N. kaouthia, O. hannah, Bungarus candidus/fasciatus); showed notable paraspecific activity against Hydrophis schistosus."
+  },
+  {
+    "id": "qsmi_c_rhodostoma",
+    "name": "Thai Malayan Pit Viper Antivenom (QSMI)",
+    "manufacturer": "Queen Saovabha Memorial Institute (Thai Red Cross)",
+    "country": "Thailand",
+    "regionsServed": ["Thailand", "Malaysia", "Indonesia", "Vietnam"],
+    "valence": "monovalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["c_rhodostoma"],
+    "notes": "Tested against C. rhodostoma venoms across Thailand, Malaysia, Indonesia, and Vietnam with regional immunoreactivity differences."
+  },
+  {
+    "id": "china_bm_mono",
+    "name": "Chinese Bungarus multicinctus Monovalent Antivenin",
+    "manufacturer": "Shanghai Serum Bio-Technology",
+    "country": "China",
+    "regionsServed": ["China"],
+    "valence": "monovalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["b_multicinctus"],
+    "notes": "Strong recognition of large venom fractions; comparatively weaker recognition of low-MW α- and γ-bungarotoxins."
+  },
+  {
+    "id": "taiwan_neuro_biv",
+    "name": "Taiwan Neuro Bivalent Antivenom",
+    "manufacturer": "Taiwan CDC",
+    "country": "Taiwan",
+    "regionsServed": ["Taiwan"],
+    "valence": "bivalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["b_multicinctus"],
+    "notes": "Bivalent neurotoxic antivenom targeting Bungarus multicinctus and Naja atra in Taiwan."
+  },
+  {
+    "id": "csl_taipan",
+    "name": "Seqirus / bioCSL Taipan Antivenom",
+    "manufacturer": "Seqirus (formerly bioCSL)",
+    "country": "Australia",
+    "regionsServed": ["Australia", "Papua New Guinea"],
+    "valence": "monovalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["o_scutellatus"],
+    "notes": "Standard treatment for coastal and inland taipan envenoming in Australia and PNG."
+  },
+  {
+    "id": "csl_brown",
+    "name": "Seqirus / bioCSL Brown Snake Antivenom",
+    "manufacturer": "Seqirus (formerly bioCSL)",
+    "country": "Australia",
+    "regionsServed": ["Australia"],
+    "valence": "monovalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["p_textilis"],
+    "notes": "Primary antivenom for Pseudonaja species envenoming in mainland Australia."
+  },
+  {
+    "id": "csl_sea_snake",
+    "name": "Seqirus / bioCSL Sea Snake Antivenom",
+    "manufacturer": "Seqirus (formerly bioCSL)",
+    "country": "Australia",
+    "regionsServed": ["Australia", "Southeast Asia", "Malaysia"],
+    "valence": "monovalent",
+    "antibodyFormat": "F(ab')2",
+    "immunizingSpeciesIds": ["h_schistosus"],
+    "notes": "Definitive treatment for sea snake envenoming; produced from Hydrophis schistosus venom from Penang, Malaysia."
+  }
+]

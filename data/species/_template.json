@@ -1,0 +1,51 @@
+{
+  "id": "genus_species",
+  "slug": "genus-species",
+  "scientificName": "Genus species",
+  "commonNames": ["Common name"],
+  "venomGroup": "spider",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Arachnida",
+    "order": "Araneae",
+    "family": "FamilyName",
+    "genus": "Genus",
+    "species": "species",
+    "subspecies": [],
+    "whoCategory": "not_applicable"
+  },
+  "regions": ["Region or Country"],
+  "primaryVenomTypes": ["neurotoxic"],
+  "toxinFamilyIds": ["ICK"],
+  "summary": "Concise 1-2 sentence overview of medical importance and venom profile.",
+  "distribution": {
+    "text": "Known geographic range and studied populations.",
+    "refIds": ["ref_example"]
+  },
+  "composition": [
+    {
+      "population": "Population or study scope",
+      "finding": "Key proteomic/transcriptomic finding paraphrased from source.",
+      "refIds": ["ref_example"]
+    }
+  ],
+  "quantified": [],
+  "clinical": {
+    "summary": "Characteristic clinical syndrome.",
+    "symptoms": ["Symptom 1", "Symptom 2"],
+    "refIds": ["ref_example"],
+    "needsDetail": false
+  },
+  "antivenom": {
+    "coveredByIds": [],
+    "notes": [],
+    "hasEffectiveAntivenom": "unknown"
+  },
+  "notableToxins": [],
+  "paperRefs": [
+    { "label": "S1", "refId": "ref_example" }
+  ],
+  "externalLinks": [],
+  "lastUpdated": "2026-12-20"
+}

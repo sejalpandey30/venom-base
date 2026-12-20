@@ -1,0 +1,125 @@
+{
+  "id": "naja_naja",
+  "slug": "naja-naja",
+  "scientificName": "Naja naja",
+  "commonNames": ["Indian cobra", "Spectacled cobra"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Naja",
+    "species": "naja",
+    "subspecies": [],
+    "ncbiTaxId": 35670,
+    "whoCategory": "1"
+  },
+  "regions": ["India", "Sri Lanka", "Pakistan"],
+  "primaryVenomTypes": ["neurotoxic", "postsynaptic_neurotoxic", "cytotoxic"],
+  "toxinFamilyIds": ["3FTx", "PLA2", "CRISP", "SVMP"],
+  "summary": "One of India's \"Big Four\" medically important snakes. Venom is dominated by three-finger toxins, with composition that varies between populations.",
+  "distribution": {
+    "text": "Found across most of India except the northeastern states; also reported from Sri Lanka and Pakistan. Co-occurs with Naja kaouthia in the northern Gangetic plain.",
+    "refIds": ["deka_2023_toxins", "pmc7690644"]
+  },
+  "composition": [
+    {
+      "population": "Sri Lanka",
+      "finding": "Three-finger toxins make up 72.19% of venom proteins and 87.54% of toxin transcript expression.",
+      "refIds": ["naja_naja_pmc8402536"]
+    },
+    {
+      "population": "India vs Sri Lanka",
+      "finding": "3FTx dominant (cytotoxin subtype predominant), then PLA2, CRISP, SVMP and others. Postsynaptic neurotoxins first identified in the Sri Lankan venom.",
+      "refIds": ["pmid_26506536"]
+    },
+    {
+      "population": "India (genus-wide)",
+      "finding": "Naja naja, N. oxiana and N. kaouthia profiled; PLA2 neutralization poor for venoms far from the immunizing venom source.",
+      "refIds": ["deka_2023_toxins"]
+    },
+    {
+      "population": "Pakistan",
+      "finding": "Comparative proteomics of N. naja and N. oxiana.",
+      "refIds": ["pmc7690644"]
+    },
+    {
+      "population": "Big Four comparison",
+      "finding": "3FTx and PLA2 in both cobra and krait; more SVMPs in N. naja than in B. caeruleus.",
+      "refIds": ["choudhury_2017_toxicon"]
+    }
+  ],
+  "quantified": [
+    {
+      "toxinFamilyId": "3FTx",
+      "population": "Sri Lanka",
+      "percentage": 72.19,
+      "basis": "proteome",
+      "refId": "naja_naja_pmc8402536"
+    },
+    {
+      "toxinFamilyId": "3FTx",
+      "population": "Sri Lanka",
+      "percentage": 87.54,
+      "basis": "transcriptome",
+      "refId": "naja_naja_pmc8402536"
+    }
+  ],
+  "genome": {
+    "text": "Near-chromosomal assembly (scaffold N50 223.35 Mb); 23,248 protein-coding genes, 12,346 expressed in venom gland; 139 toxin genes from 33 families; 19 venom-gland-specific toxin genes proposed as the core venom.",
+    "assemblyStatus": "chromosome",
+    "refIds": ["pmid_31907489"]
+  },
+  "clinical": {
+    "summary": "Systemic neuromuscular paralysis plus local cytotoxic effects (detailed symptom list still to be expanded from clinical literature).",
+    "symptoms": ["Systemic neuromuscular paralysis", "Local pain and swelling"],
+    "refIds": ["naja_naja_pmc8402536", "pmid_26506536"],
+    "needsDetail": true
+  },
+  "antivenom": {
+    "coveredByIds": ["indian_pav"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Indian polyvalent antivenom is made from the Big Four venoms.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["deka_2023_toxins"],
+        "evidenceType": "production"
+      },
+      {
+        "text": "VINS polyvalent antivenom bound all toxins from Indian and Sri Lankan venoms, but more avidly to the Indian venom.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmid_26506536"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "Venoms richer in neurotoxins appear less effectively neutralized by marketed Indian antivenoms.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["naja_naja_pmc8402536"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "Cross-population PLA2 neutralization is a known gap.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["deka_2023_toxins"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["Cytotoxins (3FTx)", "Postsynaptic α-neurotoxins", "Cobra venom factor"],
+  "paperRefs": [
+    { "label": "S1", "refId": "naja_naja_pmc8402536" },
+    { "label": "S2", "refId": "pmid_26506536" },
+    { "label": "S3", "refId": "pmid_31907489" },
+    { "label": "S4", "refId": "deka_2023_toxins" },
+    { "label": "S5", "refId": "pmc7690644" },
+    { "label": "S6", "refId": "choudhury_2017_toxicon" },
+    { "label": "S7", "refId": "bmcbiol_2024_ontogeny" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 35670", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=35670" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

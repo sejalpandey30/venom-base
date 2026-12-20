@@ -1,0 +1,91 @@
+{
+  "id": "o_hannah",
+  "slug": "o-hannah",
+  "scientificName": "Ophiophagus hannah",
+  "commonNames": ["King cobra"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Ophiophagus",
+    "species": "hannah",
+    "subspecies": [],
+    "ncbiTaxId": 8665,
+    "whoCategory": "2"
+  },
+  "regions": ["Southeast Asia", "India", "South China"],
+  "primaryVenomTypes": ["neurotoxic", "postsynaptic_neurotoxic", "cytotoxic"],
+  "toxinFamilyIds": ["3FTx", "SVMP", "CRISP", "PLA2", "Kunitz", "LAAO"],
+  "summary": "The world's largest venomous snake. Envenoming is highly lethal, mainly neurotoxic with local tissue damage, and a draft genome is available.",
+  "distribution": {
+    "text": "Widely distributed across the Indian subcontinent, Southeast Asia and southern China.",
+    "refIds": ["scielo_ohannah_jvatitd", "pmc4566206"]
+  },
+  "composition": [
+    {
+      "population": "Malaysia",
+      "finding": "23 toxin families identified; 3FTx and SVMP have the most diverse isoforms; neurotoxins are the major 3FTx.",
+      "refIds": ["pmc4566206"]
+    },
+    {
+      "population": "Indonesia (Bali), proteome",
+      "finding": "UniProt lists these families: 3FTx, SVMP, CRISP, PLA2, cobra venom factor, VEGF, LAAO, natriuretic peptide, PDE, vespryn, kallikrein, Kunitz.",
+      "refIds": ["venomzone_ohannah"]
+    },
+    {
+      "population": "Variation",
+      "finding": "Venom proteomes reported in different studies show marked discrepancies in detail.",
+      "refIds": ["scielo_ohannah_jvatitd"]
+    }
+  ],
+  "quantified": [],
+  "genome": {
+    "text": "Draft genome of an Indonesian male; haploid size 1.36-1.59 Gbp; 12 venom toxin gene families annotated. The accessory venom gland expresses toxins very differently from the main gland.",
+    "assemblyStatus": "draft",
+    "refIds": ["pmid_24297900"]
+  },
+  "clinical": {
+    "summary": "Neurotoxicity paralysing respiratory muscles, leading to rapid death if untreated.",
+    "symptoms": ["Rapidly progressive neurotoxicity", "Respiratory muscle paralysis", "Local tissue damage"],
+    "refIds": ["scielo_ohannah_jvatitd"],
+    "needsDetail": true
+  },
+  "antivenom": {
+    "coveredByIds": ["qsmi_neuro_poly"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Neurotoxins differ from those of Naja kaouthia, consistent with poor cross-neutralization by N. kaouthia antivenom.",
+        "antivenomIds": ["qsmi_n_kaouthia"],
+        "refIds": ["pmc4566206"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "The Malaysian study disputes the use of Naja cobra antivenoms for king cobra envenoming.",
+        "antivenomIds": ["qsmi_n_kaouthia"],
+        "refIds": ["pmc4566206"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "Antivenom availability and efficacy are limited.",
+        "refIds": ["scielo_ohannah_jvatitd"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["Ohanin (vespryn)", "Hannahotoxin / α-neurotoxins (3FTx)", "King cobra SVMPs"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_24297900" },
+    { "label": "S2", "refId": "pmc4566206" },
+    { "label": "S3", "refId": "scielo_ohannah_jvatitd" },
+    { "label": "S4", "refId": "venomzone_ohannah" }
+  ],
+  "externalLinks": [
+    { "label": "VenomZone: Ophiophagus hannah", "source": "VenomZone", "url": "https://venomzone.expasy.org/1796" },
+    { "label": "NCBI Taxonomy 8665", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8665" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "snake",
+    "label": "Snake",
+    "pluralLabel": "Snakes",
+    "folder": "snakes",
+    "description": "Venomous squamate reptiles (Elapidae, Viperidae, and expandable to Colubridae/Atractaspididae) delivering complex proteinaceous venoms via specialized fangs.",
+    "deliveryMechanism": "Modified maxillary fangs (proteroglyphous, solenoglyphous, or opisthoglyphous)"
+  },
+  {
+    "id": "spider",
+    "label": "Spider",
+    "pluralLabel": "Spiders",
+    "folder": "spiders",
+    "description": "Arachnids whose venoms are typically rich in disulfide-bonded neurotoxic peptides (ICK/knottin fold), enzymes, and small-molecule modulators.",
+    "deliveryMechanism": "Cheliceral fangs connected to prosomal venom glands"
+  },
+  {
+    "id": "scorpion",
+    "label": "Scorpion",
+    "pluralLabel": "Scorpions",
+    "folder": "scorpions",
+    "description": "Arachnids producing venoms rich in voltage-gated ion channel toxins (Na⁺, K⁺, Ca²⁺, Cl⁻ blockers/modulators) and antimicrobial peptides.",
+    "deliveryMechanism": "Telson stinger (aculeus)"
+  },
+  {
+    "id": "cone_snail",
+    "label": "Cone Snail",
+    "pluralLabel": "Cone Snails",
+    "folder": "cone-snails",
+    "description": "Predatory marine gastropods producing extraordinarily diverse conopeptide/conotoxin libraries targeting ion channels and receptors.",
+    "deliveryMechanism": "Hollow harpoon-like radular tooth"
+  },
+  {
+    "id": "jellyfish",
+    "label": "Jellyfish",
+    "pluralLabel": "Jellyfish",
+    "folder": "jellyfish",
+    "description": "Cnidarians (e.g., cubozoans) delivering pore-forming toxins, neurotoxins, and cytolysins via microscopic stinging capsules.",
+    "deliveryMechanism": "Nematocysts (cnidocytes) along tentacles"
+  },
+  {
+    "id": "cephalopod",
+    "label": "Cephalopod",
+    "pluralLabel": "Cephalopods",
+    "folder": "cephalopods",
+    "description": "Venomous marine molluscs (such as blue-ringed octopuses) employing salivary gland toxins including tetrodotoxin and peptide neurotoxins.",
+    "deliveryMechanism": "Chitinous beak and posterior salivary gland secretions"
+  },
+  {
+    "id": "lizard",
+    "label": "Venomous Lizard",
+    "pluralLabel": "Venomous Lizards",
+    "folder": "lizards",
+    "description": "Toxicoferan lizards (e.g., Helodermatidae) producing kallikrein-like proteases, helokinestatins, and exendin peptides.",
+    "deliveryMechanism": "Grooved mandibular teeth and venom glands"
+  },
+  {
+    "id": "amphibian",
+    "label": "Amphibian",
+    "pluralLabel": "Amphibians",
+    "folder": "amphibians",
+    "description": "Poisonous/venomous amphibians secreting bioactive alkaloids, biogenic amines, and cytolytic peptides from dermal glands.",
+    "deliveryMechanism": "Dermal granular/parotoid glands (or spines in rare venomous frogs)"
+  },
+  {
+    "id": "hymenoptera",
+    "label": "Bee / Wasp / Ant",
+    "pluralLabel": "Hymenoptera",
+    "folder": "hymenoptera",
+    "description": "Eusocial insects producing venoms rich in melittin, mastoparans, phospholipases, hyaluronidase, and allergenic peptides.",
+    "deliveryMechanism": "Modified ovipositor stinger"
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "id": "h_schistosus",
+  "slug": "h-schistosus",
+  "scientificName": "Hydrophis schistosus",
+  "commonNames": ["Beaked sea snake"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "subfamily": "Hydrophiinae",
+    "genus": "Hydrophis",
+    "species": "schistosus",
+    "subspecies": [],
+    "ncbiTaxId": 8685,
+    "whoCategory": "1"
+  },
+  "regions": ["Malaysia", "Southeast Asia"],
+  "primaryVenomTypes": ["neurotoxic", "postsynaptic_neurotoxic", "myotoxic", "nephrotoxic"],
+  "toxinFamilyIds": ["3FTx", "PLA2", "CRISP", "SVMP", "LAAO"],
+  "summary": "A common sea snake. Envenoming causes neuromuscular paralysis and systemic myotoxicity, sometimes with acute kidney injury; its venom is a minimalist arsenal dominated by short neurotoxins.",
+  "distribution": {
+    "text": "Coastal waters of Southeast Asia, studied from Malaysian waters.",
+    "refIds": ["pmid_26047715"]
+  },
+  "composition": [
+    {
+      "population": "Malaysia",
+      "finding": "Short neurotoxin up to about 60%, with moderate long neurotoxin and PLA2; minor CRISP (1.3%), SVMP (0.5%) and LAAO (0.2%).",
+      "refIds": ["pmid_26047715"]
+    },
+    {
+      "population": "Toxin comparison",
+      "finding": "Venom is predominated by short neurotoxin, unlike Thai Naja kaouthia, which is richer in long neurotoxin.",
+      "refIds": ["pmc4848613"]
+    }
+  ],
+  "quantified": [
+    { "toxinFamilyId": "3FTx", "population": "Malaysia (short neurotoxin)", "percentage": 60, "basis": "proteome", "note": "Reported as up to about 60%", "refId": "pmid_26047715" },
+    { "toxinFamilyId": "CRISP", "population": "Malaysia", "percentage": 1.3, "basis": "proteome", "refId": "pmid_26047715" },
+    { "toxinFamilyId": "SVMP", "population": "Malaysia", "percentage": 0.5, "basis": "proteome", "refId": "pmid_26047715" },
+    { "toxinFamilyId": "LAAO", "population": "Malaysia", "percentage": 0.2, "basis": "proteome", "refId": "pmid_26047715" }
+  ],
+  "antivenom": {
+    "coveredByIds": ["csl_sea_snake", "qsmi_neuro_poly"],
+    "hasEffectiveAntivenom": "yes",
+    "notes": [
+      {
+        "text": "Australian CSL Sea Snake Antivenom is the definitive treatment, produced from H. schistosus venom from Penang.",
+        "antivenomIds": ["csl_sea_snake"],
+        "refIds": ["pmid_26047715"],
+        "evidenceType": "production"
+      },
+      {
+        "text": "Cobra and neuro-polyvalent antivenoms neutralized long neurotoxin and basic PLA2 moderately but short neurotoxin weakly.",
+        "antivenomIds": ["qsmi_neuro_poly"],
+        "refIds": ["pmc4848613"],
+        "evidenceType": "cross_neutralization"
+      },
+      {
+        "text": "Thai neuro polyvalent antivenom gave the strongest paraspecific protection against sea snake venom among three antivenoms tested.",
+        "antivenomIds": ["qsmi_neuro_poly"],
+        "refIds": ["pmc4344642"],
+        "evidenceType": "cross_neutralization"
+      }
+    ]
+  },
+  "notableToxins": ["Short-chain α-neurotoxin (3FTx)", "Enhydrina / basic myotoxic PLA2"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_26047715" },
+    { "label": "S2", "refId": "pmc4848613" },
+    { "label": "S3", "refId": "pmc4344642" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8685", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8685" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

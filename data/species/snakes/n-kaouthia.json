@@ -1,0 +1,88 @@
+{
+  "id": "n_kaouthia",
+  "slug": "n-kaouthia",
+  "scientificName": "Naja kaouthia",
+  "commonNames": ["Monocled cobra"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Naja",
+    "species": "kaouthia",
+    "subspecies": [],
+    "ncbiTaxId": 8649,
+    "whoCategory": "1"
+  },
+  "regions": ["Northeast India", "Bangladesh", "Southeast Asia"],
+  "primaryVenomTypes": ["neurotoxic", "postsynaptic_neurotoxic", "cytotoxic"],
+  "toxinFamilyIds": ["3FTx", "PLA2"],
+  "summary": "A category I medically important cobra of the eastern Indian subcontinent and Indochina. Venom is rich in neurotoxins and differs between countries, so region-specific antivenoms are advised.",
+  "distribution": {
+    "text": "Eastern and northeastern India, Nepal, Bangladesh, Myanmar, Thailand, Vietnam, Malaysia and southern China. Co-occurs with Naja naja in the northern Gangetic plain.",
+    "refIds": ["deka_2023_toxins", "peerj_3142"]
+  },
+  "composition": [
+    {
+      "population": "Thailand (proteome)",
+      "finding": "38 proteins identified or assigned to families, including 3FTx, PLA2 and several minor families.",
+      "refIds": ["pmid_25771242"]
+    },
+    {
+      "population": "Thailand vs Malaysia",
+      "finding": "Long-chain neurotoxin is about 33% in Thai venom versus about 4% in Malaysian.",
+      "refIds": ["peerj_3142"]
+    },
+    {
+      "population": "Malaysia vs Thailand (transcriptome)",
+      "finding": "α-neurotoxins make up about 80% of toxin expression.",
+      "refIds": ["peerj_3142"]
+    },
+    {
+      "population": "India",
+      "finding": "Less compositional variation among N. kaouthia than among N. naja.",
+      "refIds": ["deka_2023_toxins"]
+    }
+  ],
+  "quantified": [
+    { "toxinFamilyId": "3FTx", "population": "Thailand (long-chain neurotoxin)", "percentage": 33, "basis": "proteome", "refId": "peerj_3142" },
+    { "toxinFamilyId": "3FTx", "population": "Malaysia (long-chain neurotoxin)", "percentage": 4, "basis": "proteome", "refId": "peerj_3142" },
+    { "toxinFamilyId": "3FTx", "population": "Malaysia/Thailand (α-neurotoxins)", "percentage": 80, "basis": "transcriptome", "refId": "peerj_3142" }
+  ],
+  "antivenom": {
+    "coveredByIds": ["qsmi_n_kaouthia", "qsmi_neuro_poly"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Commercial polyvalent antivenom did not effectively neutralize the lethality and toxicity of several N. kaouthia venom samples.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["deka_2023_toxins", "dst_nkaouthia_news"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "A human IgG response study found weaker responses to the key α-neurotoxins and no neutralization.",
+        "refIds": ["pmid_25771242"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "Thai N. kaouthia monovalent antivenom cross-neutralizes the related N. sumatrana to varying degrees.",
+        "antivenomIds": ["qsmi_n_kaouthia"],
+        "refIds": ["peerj_3142"],
+        "evidenceType": "cross_neutralization"
+      }
+    ]
+  },
+  "notableToxins": ["α-cobratoxin (long-chain 3FTx)", "Cobrotoxin / short-chain 3FTx", "Cytotoxins"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_25771242" },
+    { "label": "S2", "refId": "peerj_3142" },
+    { "label": "S3", "refId": "deka_2023_toxins" },
+    { "label": "S4", "refId": "dst_nkaouthia_news" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8649", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8649" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

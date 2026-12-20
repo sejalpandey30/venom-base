@@ -1,0 +1,78 @@
+{
+  "id": "b_arietans",
+  "slug": "b-arietans",
+  "scientificName": "Bitis arietans",
+  "commonNames": ["Puff adder"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Viperinae",
+    "genus": "Bitis",
+    "species": "arietans",
+    "subspecies": [],
+    "ncbiTaxId": 8692,
+    "whoCategory": "1"
+  },
+  "regions": ["Nigeria", "Tanzania", "South Africa", "Arabian Peninsula"],
+  "primaryVenomTypes": ["cytotoxic", "hemotoxic", "myotoxic"],
+  "toxinFamilyIds": ["SVMP", "SVSP", "PLA2", "CTL"],
+  "summary": "Widespread across sub-Saharan Africa and the Arabian Peninsula and a leading cause of snakebite there. Venom is potently cytotoxic, causing pain, swelling, blistering and necrosis.",
+  "distribution": {
+    "text": "Sub-Saharan Africa and parts of the Arabian Peninsula.",
+    "refIds": ["pmc11524477"]
+  },
+  "composition": [
+    {
+      "population": "Main families",
+      "finding": "SVMPs, SVSPs, PLA2s and C-type lectin-like proteins.",
+      "refIds": ["pmc11524477"]
+    },
+    {
+      "population": "Nigeria (proteome)",
+      "finding": "Serine proteases 22.31% and metalloproteinases 21.06% of venom proteins.",
+      "refIds": ["dingwoke_2021_bbrep"]
+    },
+    {
+      "population": "Nigeria, Tanzania, South Africa",
+      "finding": "Distinct venom gland transcriptomes, proteomes and functional activity in the three regions.",
+      "refIds": ["pmc11524477"]
+    }
+  ],
+  "quantified": [
+    { "toxinFamilyId": "SVSP", "population": "Nigeria", "percentage": 22.31, "basis": "proteome", "refId": "dingwoke_2021_bbrep" },
+    { "toxinFamilyId": "SVMP", "population": "Nigeria", "percentage": 21.06, "basis": "proteome", "refId": "dingwoke_2021_bbrep" }
+  ],
+  "antivenom": {
+    "coveredByIds": ["saimr_poly", "echitab_plus_icp"],
+    "hasEffectiveAntivenom": "yes",
+    "notes": [
+      {
+        "text": "Variation between regions does not appear to substantially affect in vitro efficacy of three African polyvalent antivenoms (SAIMR, EchiTAb-Plus, Fav-Afrique).",
+        "antivenomIds": ["saimr_poly", "echitab_plus_icp"],
+        "refIds": ["pmc11524477"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "SAIMR antivenom prevented cytotoxicity in muscle cells but did not block some other in vitro effects.",
+        "antivenomIds": ["saimr_poly"],
+        "refIds": ["pmc4052254"],
+        "evidenceType": "efficacy"
+      }
+    ]
+  },
+  "notableToxins": ["Bitiscetin (CTL)", "Cytotoxic SVMPs and SVSPs"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmc11524477" },
+    { "label": "S2", "refId": "dingwoke_2021_bbrep" },
+    { "label": "S3", "refId": "pmc4052254" },
+    { "label": "S4", "refId": "pmc4340965" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8692", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8692" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

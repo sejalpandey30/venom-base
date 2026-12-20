@@ -1,0 +1,69 @@
+{
+  "id": "b_jararaca",
+  "slug": "b-jararaca",
+  "scientificName": "Bothrops jararaca",
+  "commonNames": ["Jararaca"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Crotalinae",
+    "genus": "Bothrops",
+    "species": "jararaca",
+    "subspecies": [],
+    "ncbiTaxId": 8724,
+    "whoCategory": "1"
+  },
+  "regions": ["Brazil"],
+  "primaryVenomTypes": ["hemotoxic", "cytotoxic", "procoagulant"],
+  "toxinFamilyIds": ["SVMP", "PLA2", "SVSP"],
+  "summary": "A major cause of the roughly 30,000 snake envenomings registered yearly in Brazil, and the reference venom for testing bothropic antivenom potency. Its venom changes sharply with age.",
+  "distribution": {
+    "text": "Abundant with a broad geographic distribution in Brazil.",
+    "refIds": ["pmc7179968"]
+  },
+  "composition": [
+    {
+      "population": "Newborn vs adult",
+      "finding": "Venom gland transcripts differ quantitatively; newborn glands have very high metalloproteinase content, tied to a diet shift from ectotherm to endotherm prey.",
+      "refIds": ["pmc3302817"]
+    },
+    {
+      "population": "Activity",
+      "finding": "Adult venom is mainly proteolytic with local tissue damage; juvenile venom mainly causes coagulation disorders.",
+      "refIds": ["pmc8191990"]
+    }
+  ],
+  "quantified": [],
+  "antivenom": {
+    "coveredByIds": ["butantan_antibothropic"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Brazil's commercial antibothropic antivenom, made with adult venom, is less effective at neutralizing newborn venom.",
+        "antivenomIds": ["butantan_antibothropic"],
+        "refIds": ["pmc3302817"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "B. jararaca is the reference venom for assessing bothropic antivenom potency in Brazil.",
+        "antivenomIds": ["butantan_antibothropic"],
+        "refIds": ["pmc7179968"],
+        "evidenceType": "production"
+      }
+    ]
+  },
+  "notableToxins": ["Jararhagin (P-III SVMP)", "Bradykinin-potentiating peptides (BPPs; captopril template)"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmc3302817" },
+    { "label": "S2", "refId": "pmc7179968" },
+    { "label": "S3", "refId": "pmc8191990" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8724", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8724" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

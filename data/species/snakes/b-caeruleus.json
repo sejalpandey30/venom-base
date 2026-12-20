@@ -1,0 +1,112 @@
+{
+  "id": "b_caeruleus",
+  "slug": "b-caeruleus",
+  "scientificName": "Bungarus caeruleus",
+  "commonNames": ["Common krait"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Bungarus",
+    "species": "caeruleus",
+    "subspecies": [],
+    "ncbiTaxId": 132961,
+    "whoCategory": "1"
+  },
+  "regions": ["India", "Sri Lanka", "Pakistan"],
+  "primaryVenomTypes": ["neurotoxic", "presynaptic_neurotoxic", "postsynaptic_neurotoxic"],
+  "toxinFamilyIds": ["PLA2", "3FTx", "AChE", "HYAL"],
+  "summary": "One of India's Big Four, responsible for the second-highest number of snakebite deaths there. Venom is mainly presynaptic neurotoxins causing paralysis, and bites are often painless, which delays diagnosis.",
+  "distribution": {
+    "text": "Widely distributed across India; shares range with look-alike kraits such as Bungarus sindanus in southeastern Pakistan and western India. Venoms studied from India, Sri Lanka and Pakistan.",
+    "refIds": ["pmid_28476572", "rashmi_2024_fphar"]
+  },
+  "composition": [
+    {
+      "population": "Sri Lanka",
+      "finding": "PLA2 makes up 64.5% of venom proteins, with at least 4.6% presynaptic β-bungarotoxin A-chains.",
+      "refIds": ["pmid_28476572"]
+    },
+    {
+      "population": "Southern India",
+      "finding": "57 proteins from 12 venom protein families identified.",
+      "refIds": ["pmid_31002271"]
+    },
+    {
+      "population": "Big Four comparison",
+      "finding": "PLA2 and 3FTx in both krait and cobra; acetylcholinesterase and hyaluronidase found in krait venom.",
+      "refIds": ["choudhury_2017_toxicon"]
+    },
+    {
+      "population": "Southern India (cryptic species)",
+      "finding": "A newly described krait, Bungarus romulusi, has a strongly contrasting venom profile from western Indian kraits.",
+      "refIds": ["pmc7832344"]
+    },
+    {
+      "population": "Eight Indian populations",
+      "finding": "Considerable variation in composition, function and pharmacology between populations.",
+      "refIds": ["rashmi_2024_fphar"]
+    }
+  ],
+  "quantified": [
+    {
+      "toxinFamilyId": "PLA2",
+      "population": "Sri Lanka",
+      "percentage": 64.5,
+      "basis": "proteome",
+      "note": "Includes at least 4.6% presynaptic β-bungarotoxin A-chains",
+      "refId": "pmid_28476572"
+    }
+  ],
+  "clinical": {
+    "summary": "Neuromuscular paralysis; envenoming is often painless with minimal local signs, so diagnosis is delayed.",
+    "symptoms": ["Painless bite with minimal local signs", "Descending neuromuscular paralysis", "Delayed clinical presentation"],
+    "refIds": ["pmid_28476572", "rashmi_2024_fphar"],
+    "needsDetail": true
+  },
+  "antivenom": {
+    "coveredByIds": ["indian_pav"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Commercial Indian antivenoms are made against B. caeruleus only; other kraits are treated with the Big Four product.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmc7832344"],
+        "evidenceType": "production"
+      },
+      {
+        "text": "VINS polyvalent antivenom neutralized Sri Lankan and Indian venoms to a comparable extent; Pakistani venom was only moderately neutralized (0.3 mg venom per ml).",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmid_28476572"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "Antivenom recognized large proteins (>45 kDa) better than small PLA2 and 3FTx toxins (<15 kDa).",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmid_31002271"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "A 2024 study found poor neutralizing potency of Indian antivenoms against most krait populations.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["rashmi_2024_fphar"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["β-bungarotoxin", "α-bungarotoxin (3FTx)", "Acetylcholinesterase"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_31002271" },
+    { "label": "S2", "refId": "pmid_28476572" },
+    { "label": "S3", "refId": "choudhury_2017_toxicon" },
+    { "label": "S4", "refId": "pmc7832344" },
+    { "label": "S5", "refId": "rashmi_2024_fphar" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 132961", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=132961" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

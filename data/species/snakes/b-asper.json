@@ -1,0 +1,76 @@
+{
+  "id": "b_asper",
+  "slug": "b-asper",
+  "scientificName": "Bothrops asper",
+  "commonNames": ["Terciopelo", "Fer-de-lance"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Crotalinae",
+    "genus": "Bothrops",
+    "species": "asper",
+    "subspecies": [],
+    "ncbiTaxId": 8722,
+    "whoCategory": "1"
+  },
+  "regions": ["Costa Rica", "Colombia", "Central America", "South America"],
+  "primaryVenomTypes": ["hemotoxic", "cytotoxic", "myotoxic", "procoagulant"],
+  "toxinFamilyIds": ["SVMP", "PLA2", "SVSP"],
+  "summary": "The clinically most important snake in Central America and northern South America, responsible for an estimated 50-80% of snakebites. Venom changes with geography and age.",
+  "distribution": {
+    "text": "Central America and northern South America; studied in Caribbean and Pacific populations of Costa Rica and in south-western Colombian lineages.",
+    "refIds": ["pmid_18557640", "pmc7877754"]
+  },
+  "composition": [
+    {
+      "population": "Costa Rica, neonate vs adult",
+      "finding": "Shift from PIII-SVMP-rich to PI-SVMP-rich venom with age, and a different set of PLA2s in adults.",
+      "refIds": ["pmid_18557640"]
+    },
+    {
+      "population": "Caribbean vs Pacific",
+      "finding": "Venom protein similarity between the two populations may be around 52%.",
+      "refIds": ["pmid_19539636"]
+    }
+  ],
+  "quantified": [],
+  "antivenom": {
+    "coveredByIds": ["icp_poly_cr", "ins_col_probiol", "anavip"],
+    "hasEffectiveAntivenom": "yes",
+    "notes": [
+      {
+        "text": "Antivenoms made in Colombia (INS-COL, PROBIOL) and Costa Rica (ICP) effectively neutralized the lethality and major toxic activities of south-western Colombian B. asper lineage venoms; clinical testing is still pending.",
+        "antivenomIds": ["icp_poly_cr", "ins_col_probiol"],
+        "refIds": ["pmc7877754"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "Costa Rican monospecific antivenoms raised against the Caribbean population were effective against the Pacific population.",
+        "antivenomIds": ["icp_poly_cr"],
+        "refIds": ["gutierrez_2010_jpr"],
+        "evidenceType": "cross_neutralization"
+      },
+      {
+        "text": "Pooled venoms from both regions are recommended for antivenom production.",
+        "antivenomIds": ["icp_poly_cr"],
+        "refIds": ["gutierrez_2010_jpr"],
+        "evidenceType": "production"
+      }
+    ]
+  },
+  "notableToxins": ["P-I / P-III SVMPs", "Myotoxic Lys49/Asp49 PLA2s"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_18557640" },
+    { "label": "S2", "refId": "pmid_19539636" },
+    { "label": "S3", "refId": "pmc7877754" },
+    { "label": "S4", "refId": "gutierrez_2010_jpr" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8722", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8722" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

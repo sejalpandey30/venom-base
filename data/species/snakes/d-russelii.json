@@ -1,0 +1,111 @@
+{
+  "id": "d_russelii",
+  "slug": "d-russelii",
+  "scientificName": "Daboia russelii",
+  "commonNames": ["Russell's viper"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Viperinae",
+    "genus": "Daboia",
+    "species": "russelii",
+    "subspecies": [],
+    "ncbiTaxId": 8707,
+    "whoCategory": "1"
+  },
+  "regions": ["India", "Sri Lanka", "South Asia"],
+  "primaryVenomTypes": ["hemotoxic", "procoagulant", "neurotoxic", "nephrotoxic", "myotoxic"],
+  "toxinFamilyIds": ["PLA2", "SVMP", "SVSP", "CTL", "Kunitz"],
+  "summary": "Near pan-India distribution and arguably India's deadliest snake. Venom composition and clinical picture vary by region, and antivenom is raised from southern Indian venom.",
+  "distribution": {
+    "text": "Widespread across South Asia (Pakistan, India, Bangladesh, Nepal, Sri Lanka, Bhutan). In India it occurs in all biogeographic zones except the Trans-Himalayas, most of the Northeast and the islands.",
+    "refIds": ["archtox_2024_drusselii", "pmc7993602"]
+  },
+  "composition": [
+    {
+      "population": "Across South Asia",
+      "finding": "PLA2 is the most abundant toxin family across geographic boundaries.",
+      "refIds": ["archtox_2024_drusselii"]
+    },
+    {
+      "population": "South India",
+      "finding": "Neurotoxic PLA2 contributes about 30% of the proteome.",
+      "refIds": ["ijms_2025_drusselii"]
+    },
+    {
+      "population": "Kerala vs Tamil Nadu",
+      "finding": "52 proteins from 14 families (Irula) versus 61 from 17 families (Western Ghats).",
+      "refIds": ["ijms_2025_drusselii"]
+    },
+    {
+      "population": "Adults",
+      "finding": "PLA2 20.4%, C-type lectin 20.2%, SVSP 15%, Kunitz 13.3%, SVMP 11.4%.",
+      "refIds": ["bmcbiol_2024_ontogeny"]
+    },
+    {
+      "population": "Neonates and juveniles",
+      "finding": "PLA2 about 39-44% and SVSP about 39%.",
+      "refIds": ["bmcbiol_2024_ontogeny"]
+    },
+    {
+      "population": "Sri Lanka vs India",
+      "finding": "Venom proteomes compared to test Indian antivenom on Sri Lankan venom.",
+      "refIds": ["pmid_33995514"]
+    }
+  ],
+  "quantified": [
+    { "toxinFamilyId": "PLA2", "population": "Adults", "percentage": 20.4, "basis": "proteome", "refId": "bmcbiol_2024_ontogeny" },
+    { "toxinFamilyId": "CTL", "population": "Adults", "percentage": 20.2, "basis": "proteome", "refId": "bmcbiol_2024_ontogeny" },
+    { "toxinFamilyId": "SVSP", "population": "Adults", "percentage": 15.0, "basis": "proteome", "refId": "bmcbiol_2024_ontogeny" },
+    { "toxinFamilyId": "Kunitz", "population": "Adults", "percentage": 13.3, "basis": "proteome", "refId": "bmcbiol_2024_ontogeny" },
+    { "toxinFamilyId": "SVMP", "population": "Adults", "percentage": 11.4, "basis": "proteome", "refId": "bmcbiol_2024_ontogeny" },
+    { "toxinFamilyId": "PLA2", "population": "Neonates/juveniles", "minPct": 39, "maxPct": 44, "basis": "proteome", "refId": "bmcbiol_2024_ontogeny" },
+    { "toxinFamilyId": "SVSP", "population": "Neonates/juveniles", "percentage": 39, "basis": "proteome", "refId": "bmcbiol_2024_ontogeny" }
+  ],
+  "clinical": {
+    "summary": "Hemostatic derangement with coagulopathy, internal hemorrhage, shock and organ failure; neurotoxicity, capillary leak, myotoxicity and acute kidney injury reported in some regions.",
+    "symptoms": ["Coagulopathy", "Internal hemorrhage", "Shock and organ failure", "Regional neurotoxicity", "Capillary leak syndrome", "Myotoxicity", "Acute kidney injury"],
+    "refIds": ["archtox_2024_drusselii", "pmc7993602"],
+    "needsDetail": false
+  },
+  "antivenom": {
+    "coveredByIds": ["indian_pav"],
+    "hasEffectiveAntivenom": "partial",
+    "notes": [
+      {
+        "text": "Indian polyvalent antivenoms are raised against the Big Four, with Russell's viper venom from southern India.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmc7993602"],
+        "evidenceType": "production"
+      },
+      {
+        "text": "Commercial antivenom showed similar potency against most Indian populations, but efficacy against the north Indian population was lacking.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmc7993602"],
+        "evidenceType": "gap"
+      },
+      {
+        "text": "Region-specific venoms may need to be added to the immunization mix.",
+        "antivenomIds": ["indian_pav"],
+        "refIds": ["pmc7993602", "pmid_33995514"],
+        "evidenceType": "gap"
+      }
+    ]
+  },
+  "notableToxins": ["RVV-X (Factor X activator, SVMP)", "Neurotoxic PLA2", "Kunitz protease inhibitors"],
+  "paperRefs": [
+    { "label": "S1", "refId": "pmid_33995514" },
+    { "label": "S2", "refId": "pmc7993602" },
+    { "label": "S3", "refId": "bmcbiol_2024_ontogeny" },
+    { "label": "S4", "refId": "ijms_2025_drusselii" },
+    { "label": "S5", "refId": "archtox_2024_drusselii" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 8707", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8707" }
+  ],
+  "lastUpdated": "2026-12-20"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "e_ocellatus",
+  "slug": "e-ocellatus",
+  "scientificName": "Echis ocellatus",
+  "commonNames": ["West African carpet viper"],
+  "venomGroup": "snake",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Viperidae",
+    "subfamily": "Viperinae",
+    "genus": "Echis",
+    "species": "ocellatus",
+    "subspecies": [],
+    "ncbiTaxId": 40354,
+    "whoCategory": "1"
+  },
+  "regions": ["Nigeria", "West Africa"],
+  "primaryVenomTypes": ["hemotoxic", "procoagulant", "cytotoxic"],
+  "toxinFamilyIds": ["SVMP", "PLA2", "SVSP", "CTL"],
+  "summary": "The single most medically important snake species in West Africa. Metalloproteinase-rich venom is consistent with the hemorrhagic pathology of envenoming.",
+  "distribution": {
+    "text": "West Africa; venom studied from Nigeria (Kaltungo).",
+    "refIds": ["eocellatus_jprot_71", "dingwoke_2021_bbrep"]
+  },
+  "composition": [
+    {
+      "population": "Proteome",
+      "finding": "SVMPs are 66.5% of venom proteins; 58% of these are PIII class and 32% are a PIV-SVMP with two C-type lectin-like domains.",
+      "refIds": ["eocellatus_jprot_71"]
+    },
+    {
+      "population": "Nigeria (second study)",
+      "finding": "Metalloproteinases 34.84%, PLA2 21.19% and serine proteases 15.50%.",
+      "refIds": ["dingwoke_2021_bbrep"]
+    }
+  ],
+  "quantified": [
+    { "toxinFamilyId": "SVMP", "population": "Proteome (J Proteomics 71)", "percentage": 66.5, "basis": "proteome", "note": "58% P-III class, 32% P-IV class", "refId": "eocellatus_jprot_71" },
+    { "toxinFamilyId": "SVMP", "population": "Nigeria (Dingwoke 2021)", "percentage": 34.84, "basis": "proteome", "refId": "dingwoke_2021_bbrep" },
+    { "toxinFamilyId": "PLA2", "population": "Nigeria (Dingwoke 2021)", "percentage": 21.19, "basis": "proteome", "refId": "dingwoke_2021_bbrep" },
+    { "toxinFamilyId": "SVSP", "population": "Nigeria (Dingwoke 2021)", "percentage": 15.5, "basis": "proteome", "refId": "dingwoke_2021_bbrep" }
+  ],
+  "antivenom": {
+    "coveredByIds": ["echitab_plus_icp"],
+    "hasEffectiveAntivenom": "yes",
+    "notes": [
+      {
+        "text": "EchiTAb-Plus-ICP shows extensive cross-reactivity against all Echis and Bitis venoms studied, completely immunodepleting most components.",
+        "antivenomIds": ["echitab_plus_icp"],
+        "refIds": ["pmc2877433"],
+        "evidenceType": "efficacy"
+      },
+      {
+        "text": "An SVMP-epitope DNA-immunization antiserum neutralized hemorrhage from E. ocellatus and Cerastes cerastes venoms.",
+        "refIds": ["pmc1472699"],
+        "evidenceType": "cross_neutralization"
+      }
+    ]
+  },
+  "notableToxins": ["P-III / P-IV SVMPs (hemorrhagins)"],
+  "paperRefs": [
+    { "label": "S1", "refId": "eocellatus_jprot_71" },
+    { "label": "S2", "refId": "dingwoke_2021_bbrep" },
+    { "label": "S3", "refId": "pmc2877433" },
+    { "label": "S4", "refId": "pmc1472699" }
+  ],
+  "externalLinks": [
+    { "label": "NCBI Taxonomy 40354", "source": "NCBI Taxonomy", "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40354" }
+  ],
+  "lastUpdated": "2026-12-20"
+}
