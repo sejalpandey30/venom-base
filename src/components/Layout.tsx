@@ -1,147 +1,117 @@
-import { NavLink, Outlet } from 'react-router-dom';
-import {
-  Activity,
-  BookOpen,
-  Compass,
-  FlaskConical,
-  GitCompare,
-  Moon,
-  PlusCircle,
-  ShieldCheck,
-  Sun,
-  AlertTriangle,
-} from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
+import { Outlet, useLocation } from 'react-router-dom';
+import { Moon, Sun } from 'lucide-react';
+import { Icon } from '@astryxdesign/core/Icon';
+import { IconButton } from '@astryxdesign/core/IconButton';
 import { DATASET } from '@/lib/dataset';
+import { useColorMode } from '@/color-mode';
+import { AppLink } from '@/components/AppLink';
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Overview', icon: Activity, end: true },
-  { to: '/explorer', label: 'Explorer', icon: Compass },
-  { to: '/compare', label: 'Compare', icon: GitCompare },
-  { to: '/toxins', label: 'Toxins', icon: FlaskConical },
-  { to: '/antivenoms', label: 'Antivenoms', icon: ShieldCheck },
-  { to: '/sources', label: 'Sources', icon: BookOpen },
-  { to: '/contribute', label: 'Add Species', icon: PlusCircle },
+  { to: '/', label: 'Overview', index: '01', isEnd: true },
+  { to: '/explorer', label: 'Explorer', index: '02' },
+  { to: '/compare', label: 'Compare', index: '03' },
+  { to: '/toxins', label: 'Toxins', index: '04' },
+  { to: '/antivenoms', label: 'Antivenoms', index: '05' },
+  { to: '/sources', label: 'Sources', index: '06' },
+  { to: '/contribute', label: 'Add Species', index: '07' },
 ];
 
 export function Layout() {
-  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
-    const saved = localStorage.getItem('vkb-theme');
-    if (saved === 'light' || saved === 'dark') return saved;
-    return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-  });
+  const { pathname } = useLocation();
+  const { mode, toggleMode } = useColorMode();
+  const { stats } = DATASET;
+  const isDark = mode === 'dark';
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('vkb-theme', theme);
-  }, [theme]);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname]);
 
-  const toggleTheme = () => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  const isActive = (to: string, isEnd?: boolean) =>
+    isEnd ? pathname === '/' : pathname === to || pathname.startsWith(`${to}/`);
 
   return (
-    <div className="min-h-screen flex flex-col" style={{ background: 'var(--bg)', color: 'var(--ink)' }}>
-      {/* Top Header */}
-      <header
-        className="sticky top-0 z-30 border-b"
-        style={{ background: 'var(--bar)', borderColor: 'var(--line)' }}
+    <div className="atlas-shell">
+      <a
+        className="atlas-skip-link"
+        href="#main"
+        onClick={(event) => {
+          // HashRouter owns the URL fragment, so move focus without touching it.
+          event.preventDefault();
+          document.getElementById('main')?.focus();
+        }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-15 flex items-center justify-between gap-4">
-          <NavLink to="/" className="flex items-center gap-2.5 no-underline shrink-0" style={{ color: 'var(--ink)' }}>
-            <div
-              className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm"
-              style={{ background: 'var(--acc)', color: 'var(--acc-ink)' }}
-              aria-hidden="true"
-            >
-              VK
-            </div>
-            <div>
-              <div className="font-bold text-sm sm:text-base leading-tight tracking-tight">
-                Venom Knowledge Base
-              </div>
-              <div className="text-[11px] leading-tight hidden sm:block" style={{ color: 'var(--mute)' }}>
-                {DATASET.stats.speciesCount} species · {DATASET.stats.verifiedReferenceCount}/{DATASET.stats.referenceCount} verified refs
-              </div>
-            </div>
-          </NavLink>
+        Skip to content
+      </a>
 
-          <nav className="hidden lg:flex items-center gap-1" aria-label="Main navigation">
-            {NAV_ITEMS.map(({ to, label, icon: Icon, end }) => (
-              <NavLink
+      <header className="atlas-masthead">
+        <div className="atlas-container">
+          <div className="atlas-topbar">
+            <AppLink to="/" className="atlas-brand">
+              <span className="atlas-brand-mark" aria-hidden="true">
+                VK
+              </span>
+              <span className="atlas-brand-text">
+                <span className="atlas-brand-title">Venom Knowledge Base</span>
+                <span className="atlas-brand-sub">
+                  {stats.speciesCount} species · {stats.verifiedReferenceCount}/{stats.referenceCount}{' '}
+                  verified refs
+                </span>
+              </span>
+            </AppLink>
+
+            <div className="atlas-topbar-actions">
+              <span className="atlas-topbar-note">Research reference · not medical advice</span>
+              <IconButton
+                label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+                tooltip={isDark ? 'Light mode' : 'Dark mode'}
+                variant="ghost"
+                size="sm"
+                icon={<Icon icon={isDark ? Sun : Moon} size="sm" />}
+                onClick={toggleMode}
+              />
+            </div>
+          </div>
+
+          <nav className="atlas-nav" aria-label="Main navigation">
+            {NAV_ITEMS.map(({ to, label, index, isEnd }) => (
+              <AppLink
                 key={to}
                 to={to}
-                end={end}
-                className={({ isActive }) =>
-                  `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium no-underline transition-colors ${
-                    isActive ? '' : 'hover:opacity-90'
-                  }`
-                }
-                style={({ isActive }) =>
-                  isActive
-                    ? { background: 'var(--acc2)', color: 'var(--acc)' }
-                    : { color: 'var(--mute)' }
-                }
+                className="atlas-nav-link"
+                aria-current={isActive(to, isEnd) ? 'page' : undefined}
               >
-                <Icon size={15} />
+                <span className="atlas-nav-index" aria-hidden="true">
+                  {index}
+                </span>
                 <span>{label}</span>
-              </NavLink>
+              </AppLink>
             ))}
           </nav>
-
-          <button
-            type="button"
-            onClick={toggleTheme}
-            className="kb-btn"
-            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-            title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
-          >
-            {theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
-            <span className="hidden sm:inline">{theme === 'dark' ? 'Light' : 'Dark'}</span>
-          </button>
         </div>
-
-        {/* Mobile scrollable nav */}
-        <nav
-          className="lg:hidden flex items-center gap-1 px-4 pb-2 overflow-x-auto"
-          aria-label="Mobile navigation"
-        >
-          {NAV_ITEMS.map(({ to, label, icon: Icon, end }) => (
-            <NavLink
-              key={to}
-              to={to}
-              end={end}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-medium no-underline shrink-0"
-              style={({ isActive }) =>
-                isActive
-                  ? { background: 'var(--acc2)', color: 'var(--acc)' }
-                  : { color: 'var(--mute)' }
-              }
-            >
-              <Icon size={13} />
-              <span>{label}</span>
-            </NavLink>
-          ))}
-        </nav>
       </header>
 
-      {/* Main Content */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
-        <Outlet />
+      <main id="main" className="atlas-main" tabIndex={-1}>
+        <div className="atlas-container">
+          <Outlet />
+        </div>
       </main>
 
-      {/* Footer */}
-      <footer
-        className="border-t py-5 mt-8"
-        style={{ borderColor: 'var(--line)', color: 'var(--mute)', background: 'var(--surface)' }}
-      >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row gap-3 items-start sm:items-center justify-between text-xs">
-          <div className="flex items-start gap-2 max-w-3xl">
-            <AlertTriangle size={15} className="shrink-0 mt-0.5" style={{ color: 'var(--warn)' }} />
-            <span>
-              <strong>Research &amp; educational reference only — not medical advice.</strong> Summaries are paraphrased from cited peer-reviewed sources and verified against PubMed, Europe PMC, and Crossref. Always consult primary literature and emergency medical care for any envenoming.
-            </span>
-          </div>
-          <div className="shrink-0">
-            Data compiled: {DATASET.generatedAt.slice(0, 10)}
+      <footer className="atlas-footer">
+        <div className="atlas-container">
+          <div className="atlas-footer-row">
+            <div className="atlas-footer-note">
+              <Icon icon="warning" color="warning" size="sm" />
+              <span>
+                <strong>Research &amp; educational reference only — not medical advice.</strong>{' '}
+                Summaries are paraphrased from cited peer-reviewed sources and verified against
+                PubMed, Europe PMC, and Crossref. Always consult primary literature and emergency
+                medical care for any envenoming.
+              </span>
+            </div>
+            <div className="atlas-footer-date">
+              Data compiled: {DATASET.generatedAt.slice(0, 10)}
+            </div>
           </div>
         </div>
       </footer>

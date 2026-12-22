@@ -1,4 +1,5 @@
 import { HashRouter, Route, Routes } from 'react-router-dom';
+import { AtlasProviders } from '@/providers';
 import { Layout } from '@/components/Layout';
 import { OverviewPage } from '@/pages/OverviewPage';
 import { ExplorerPage } from '@/pages/ExplorerPage';
@@ -11,19 +12,21 @@ import { ContributePage } from '@/pages/ContributePage';
 
 export default function App() {
   return (
-    <HashRouter>
-      <Routes>
-        <Route element={<Layout />}>
-          <Route index element={<OverviewPage />} />
-          <Route path="explorer" element={<ExplorerPage />} />
-          <Route path="species/:slug" element={<SpeciesDetailPage />} />
-          <Route path="compare" element={<ComparePage />} />
-          <Route path="toxins" element={<ToxinsPage />} />
-          <Route path="antivenoms" element={<AntivenomsPage />} />
-          <Route path="sources" element={<SourcesPage />} />
-          <Route path="contribute" element={<ContributePage />} />
-        </Route>
-      </Routes>
-    </HashRouter>
+    <AtlasProviders>
+      <HashRouter>
+        <Routes>
+          <Route element={<Layout />}>
+            <Route index element={<OverviewPage />} />
+            <Route path="explorer" element={<ExplorerPage />} />
+            <Route path="species/:slug" element={<SpeciesDetailPage />} />
+            <Route path="compare" element={<ComparePage />} />
+            <Route path="toxins" element={<ToxinsPage />} />
+            <Route path="antivenoms" element={<AntivenomsPage />} />
+            <Route path="sources" element={<SourcesPage />} />
+            <Route path="contribute" element={<ContributePage />} />
+          </Route>
+        </Routes>
+      </HashRouter>
+    </AtlasProviders>
   );
 }

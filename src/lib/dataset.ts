@@ -32,7 +32,9 @@ export function getReference(refId: string): Reference | undefined {
 }
 
 export function stripInlineHtml(text: string): string {
-  return text.replace(/<\/?(?:i|em|b|strong|sup|sub)>/gi, '');
+  return text
+    .replace(/&lt;\/?(?:i|em|b|strong|sup|sub)&gt;/gi, '')
+    .replace(/<\/?(?:i|em|b|strong|sup|sub)>/gi, '');
 }
 
 export function formatCitation(ref: Reference): string {
@@ -72,42 +74,76 @@ export function safeHostname(url: string): string {
   }
 }
 
-export function getVerificationBadgeMeta(status: Reference['verification']['status']) {
+export type BadgeTone =
+  | 'neutral'
+  | 'info'
+  | 'success'
+  | 'warning'
+  | 'error'
+  | 'blue'
+  | 'cyan'
+  | 'green'
+  | 'orange'
+  | 'pink'
+  | 'purple'
+  | 'red'
+  | 'teal'
+  | 'yellow';
+
+export function getVerificationMeta(status: Reference['verification']['status']): {
+  label: string;
+  tone: BadgeTone;
+} {
   switch (status) {
     case 'verified':
-      return { label: 'Verified', className: 'kb-tag' };
+      return { label: 'Verified', tone: 'success' };
     case 'secondary':
-      return { label: 'Secondary', className: 'kb-tag kb-tag-info' };
+      return { label: 'Secondary', tone: 'info' };
     case 'redirected':
-      return { label: 'Redirected', className: 'kb-tag kb-tag-warn' };
+      return { label: 'Redirected', tone: 'warning' };
     case 'needs_review':
-      return { label: 'Needs review', className: 'kb-tag kb-tag-warn' };
+      return { label: 'Needs review', tone: 'warning' };
     case 'broken':
-      return { label: 'Broken link', className: 'kb-tag kb-tag-danger' };
+      return { label: 'Broken link', tone: 'error' };
     default:
-      return { label: 'Unverified', className: 'kb-tag kb-tag-plain' };
+      return { label: 'Unverified', tone: 'neutral' };
   }
 }
 
-export function getVenomTypeClass(colorToken: string): string {
+export function getVenomTypeTone(colorToken: string): BadgeTone {
   switch (colorToken) {
     case 'neuro':
-      return 'kb-tag kb-tag-neuro';
+      return 'blue';
     case 'hemo':
-      return 'kb-tag kb-tag-hemo';
+      return 'red';
     case 'cyto':
-      return 'kb-tag kb-tag-cyto';
+      return 'orange';
     case 'myo':
-      return 'kb-tag kb-tag-myo';
+      return 'purple';
     case 'nephro':
-      return 'kb-tag kb-tag-nephro';
+      return 'teal';
     default:
-      return 'kb-tag';
+      return 'neutral';
   }
 }
 
-export function getFamilyClass(family: string): string {
-  if (family === 'Elapidae') return 'kb-tag kb-tag-elapidae';
-  if (family === 'Viperidae') return 'kb-tag kb-tag-viperidae';
-  return 'kb-tag kb-tag-plain';
+export function getFamilyTone(family: string): BadgeTone {
+  if (family === 'Elapidae') return 'blue';
+  if (family === 'Viperidae') return 'orange';
+  return 'neutral';
+}
+
+export function getAntivenomMeta(
+  status: CompiledSpecies['antivenom']['hasEffectiveAntivenom']
+): { label: string; shortLabel: string; tone: BadgeTone } {
+  switch (status) {
+    case 'yes':
+      return { label: 'Effective AV available', shortLabel: 'Effective', tone: 'green' };
+    case 'partial':
+      return { label: 'Partial / regional gaps', shortLabel: 'Partial / gaps', tone: 'warning' };
+    case 'no':
+      return { label: 'No effective AV', shortLabel: 'None', tone: 'error' };
+    default:
+      return { label: 'AV status unknown', shortLabel: 'Unknown', tone: 'neutral' };
+  }
 }
