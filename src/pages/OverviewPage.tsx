@@ -11,7 +11,7 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Dna, FileCheck2, Gauge, Globe2 } from 'lucide-react';
 import { Button } from '@astryxdesign/core/Button';
 import { Icon } from '@astryxdesign/core/Icon';
 import { DATASET } from '@/lib/dataset';
@@ -23,7 +23,7 @@ import { ToneBadge } from '@/components/badges';
 const TOOLTIP_STYLE = {
   background: 'var(--color-background-popover)',
   borderColor: 'var(--color-border)',
-  borderRadius: 4,
+  borderRadius: 10,
   color: 'var(--color-text-primary)',
   fontSize: 12,
 };
@@ -65,18 +65,23 @@ export function OverviewPage() {
 
   return (
     <div>
-      {/* Atlas cover */}
-      <section className="atlas-hero">
-        <div className="atlas-hero-copy">
-          <Eyebrow>Multi-Taxon Architecture · Extensible Schema</Eyebrow>
-          <h1 className="atlas-hero-title">Venom &amp; Antivenom Knowledge Dashboard</h1>
-          <p className="atlas-hero-lede">
+      {/* Console cover */}
+      <section className="lab-hero" aria-labelledby="hero-title">
+        <div className="lab-hero-copy">
+          <Eyebrow>
+            <span className="lab-pulse" aria-hidden="true" />
+            Multi-Taxon Architecture · Extensible Schema
+          </Eyebrow>
+          <h1 id="hero-title" className="lab-hero-title">
+            Venom &amp; Antivenom <span className="lab-hero-em">Knowledge</span> Dashboard
+          </h1>
+          <p className="lab-hero-lede">
             A structured, literature-linked atlas of medically important venomous species—tracking
             venom composition, toxin families, syndromes, genomes, and regional antivenom gaps.
             Built to expand seamlessly from snakes to spiders, scorpions, cone snails, jellyfish,
             and beyond.
           </p>
-          <div className="atlas-hero-actions">
+          <div className="lab-hero-actions">
             <Button
               label="Open Explorer"
               variant="primary"
@@ -87,31 +92,53 @@ export function OverviewPage() {
           </div>
         </div>
 
-        <figure className="atlas-plate">
-          <span className="atlas-plate-frame">
+        <figure className="lab-scan">
+          <div className="lab-scan-viewport">
             <img
-              src="/images/plate-engraving.png"
-              alt="Antique engraving plate of a hooded cobra beside a coiled viper"
+              src="/images/specimen-scan.png"
+              alt="Fluorescent scan of a hooded cobra and a coiled viper glowing in acid-lime contours on black"
             />
-          </span>
-          <figcaption>
-            <span>Plate I</span>
-            <span>Elapidae · Viperidae</span>
+            <div className="lab-scan-hud" aria-hidden="true">
+              <div className="lab-scan-hud-row">
+                <span>Scan · 01</span>
+                <span>Elapidae / Viperidae</span>
+              </div>
+              <div className="lab-scan-hud-row">
+                <span>Live readout</span>
+                <span>{stats.speciesCount} specimens</span>
+              </div>
+            </div>
+          </div>
+          <figcaption className="lab-scan-caption">
+            <span>Specimen plate 01</span>
+            <span>Fluorescence view</span>
           </figcaption>
         </figure>
       </section>
 
-      {/* Collection ledger */}
+      {/* Collection readout */}
       <section aria-label="Collection summary">
         <div className="atlas-ledger">
-          <LedgerCell label="Species Profiled" value={stats.speciesCount} sub={`${stats.familyCount} families`} />
           <LedgerCell
+            icon={<Icon icon={Dna} size="sm" />}
+            label="Species Profiled"
+            value={stats.speciesCount}
+            sub={`${stats.familyCount} families`}
+          />
+          <LedgerCell
+            icon={<Icon icon={FileCheck2} size="sm" />}
             label="Verified References"
             value={`${stats.verifiedReferenceCount}/${stats.referenceCount}`}
             sub={`${Math.round((stats.verifiedReferenceCount / Math.max(1, stats.referenceCount)) * 100)}% audited`}
           />
-          <LedgerCell label="Regions Mapped" value={stats.regionCount} sub={`${antivenoms.length} antivenoms`} />
           <LedgerCell
+            icon={<Icon icon={Globe2} size="sm" />}
+            label="Regions Mapped"
+            value={stats.regionCount}
+            sub={`${antivenoms.length} antivenoms`}
+          />
+          <LedgerCell
+            icon={<Icon icon={Gauge} size="sm" />}
             label="Avg Completeness"
             value={`${stats.avgCompleteness}%`}
             sub={`${missingAntivenomCount} w/o effective AV`}
@@ -136,159 +163,155 @@ export function OverviewPage() {
         </section>
 
         {/* Prevalence & coverage */}
-        <section className="atlas-section">
-          <div className="atlas-chart-grid">
-            <div>
-              <SectionHeading
-                index="02"
-                title="Toxin Family Prevalence"
-                description="Number of documented species expressing each major toxin family"
-              />
-              <div className="atlas-chart atlas-chart-tall">
-                <ResponsiveContainer width="100%" height="100%">
-                  <BarChart
-                    data={toxinCounts}
-                    layout="vertical"
-                    margin={{ top: 2, right: 18, bottom: 2, left: 4 }}
-                  >
-                    <CartesianGrid horizontal={false} stroke="var(--color-border)" strokeDasharray="2 4" />
-                    <XAxis
-                      type="number"
-                      allowDecimals={false}
-                      tick={{ fontSize: 11, fill: 'var(--color-text-secondary)' }}
-                      axisLine={false}
-                      tickLine={false}
-                    />
-                    <YAxis
-                      type="category"
-                      dataKey="name"
-                      width={84}
-                      interval={0}
-                      tick={{
-                        fontSize: 11,
-                        fill: 'var(--color-text-secondary)',
-                        fontFamily: 'var(--font-family-code)',
-                      }}
-                      axisLine={{ stroke: 'var(--color-border)' }}
-                      tickLine={false}
-                    />
-                    <Tooltip
-                      cursor={{ fill: 'var(--color-background-muted)', fillOpacity: 0.55 }}
-                      formatter={(value: number, _name, item) => [
-                        `${value} species`,
-                        (item?.payload as { fullName?: string } | undefined)?.fullName ?? 'Species',
-                      ]}
-                      contentStyle={TOOLTIP_STYLE}
-                      labelStyle={{ color: 'var(--color-text-secondary)' }}
-                      itemStyle={{ color: 'var(--color-text-primary)' }}
-                    />
-                    <Bar dataKey="count" fill="var(--color-accent)" radius={[0, 3, 3, 0]} maxBarSize={14} />
-                  </BarChart>
-                </ResponsiveContainer>
-              </div>
+        <div className="lab-grid-2">
+          <section className="atlas-section">
+            <SectionHeading
+              index="02"
+              title="Toxin Family Prevalence"
+              description="Number of documented species expressing each major toxin family"
+            />
+            <div className="atlas-chart atlas-chart-tall">
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart
+                  data={toxinCounts}
+                  layout="vertical"
+                  margin={{ top: 2, right: 18, bottom: 2, left: 4 }}
+                >
+                  <CartesianGrid horizontal={false} stroke="var(--color-border)" strokeDasharray="2 4" />
+                  <XAxis
+                    type="number"
+                    allowDecimals={false}
+                    tick={{ fontSize: 11, fill: 'var(--color-text-secondary)' }}
+                    axisLine={false}
+                    tickLine={false}
+                  />
+                  <YAxis
+                    type="category"
+                    dataKey="name"
+                    width={84}
+                    interval={0}
+                    tick={{
+                      fontSize: 11,
+                      fill: 'var(--color-text-secondary)',
+                      fontFamily: 'var(--font-family-code)',
+                    }}
+                    axisLine={{ stroke: 'var(--color-border)' }}
+                    tickLine={false}
+                  />
+                  <Tooltip
+                    cursor={{ fill: 'var(--color-background-muted)', fillOpacity: 0.55 }}
+                    formatter={(value: number, _name, item) => [
+                      `${value} species`,
+                      (item?.payload as { fullName?: string } | undefined)?.fullName ?? 'Species',
+                    ]}
+                    contentStyle={TOOLTIP_STYLE}
+                    labelStyle={{ color: 'var(--color-text-secondary)' }}
+                    itemStyle={{ color: 'var(--color-text-primary)' }}
+                  />
+                  <Bar dataKey="count" fill="var(--color-accent)" radius={[0, 4, 4, 0]} maxBarSize={16} />
+                </BarChart>
+              </ResponsiveContainer>
             </div>
+          </section>
 
-            <div>
-              <SectionHeading
-                index="03"
-                title="Antivenom Coverage"
-                description="Documented efficacy status per species"
-              />
-              <div className="atlas-chart atlas-chart-sm">
-                <ResponsiveContainer width="100%" height="100%">
-                  <PieChart>
-                    <Pie
-                      data={avStatus}
-                      dataKey="value"
-                      nameKey="name"
-                      innerRadius={52}
-                      outerRadius={78}
-                      paddingAngle={2}
-                      startAngle={90}
-                      endAngle={-270}
-                      stroke="var(--color-background-surface)"
-                      strokeWidth={2}
-                    >
-                      {avStatus.map((entry) => (
-                        <Cell key={entry.name} fill={entry.color} />
-                      ))}
-                    </Pie>
-                    <Tooltip
-                      formatter={(value: number, name) => [`${value} species`, name]}
-                      contentStyle={TOOLTIP_STYLE}
-                      itemStyle={{ color: 'var(--color-text-primary)' }}
-                    />
-                  </PieChart>
-                </ResponsiveContainer>
-              </div>
-              <div className="atlas-legend">
-                {avStatus.map((item) => (
-                  <div key={item.name} className="atlas-legend-row">
-                    <span className="atlas-legend-item">
-                      <span className="atlas-swatch" style={{ background: item.color }} />
-                      {item.name}
-                    </span>
-                    <span className="atlas-legend-value">{item.value}</span>
-                  </div>
-                ))}
-              </div>
+          <section className="atlas-section">
+            <SectionHeading
+              index="03"
+              title="Antivenom Coverage"
+              description="Documented efficacy status per species"
+            />
+            <div className="atlas-chart atlas-chart-sm">
+              <ResponsiveContainer width="100%" height="100%">
+                <PieChart>
+                  <Pie
+                    data={avStatus}
+                    dataKey="value"
+                    nameKey="name"
+                    innerRadius={52}
+                    outerRadius={78}
+                    paddingAngle={2}
+                    startAngle={90}
+                    endAngle={-270}
+                    stroke="var(--color-background-card)"
+                    strokeWidth={2}
+                  >
+                    {avStatus.map((entry) => (
+                      <Cell key={entry.name} fill={entry.color} />
+                    ))}
+                  </Pie>
+                  <Tooltip
+                    formatter={(value: number, name) => [`${value} species`, name]}
+                    contentStyle={TOOLTIP_STYLE}
+                    itemStyle={{ color: 'var(--color-text-primary)' }}
+                  />
+                </PieChart>
+              </ResponsiveContainer>
             </div>
-          </div>
-        </section>
+            <div className="atlas-legend">
+              {avStatus.map((item) => (
+                <div key={item.name} className="atlas-legend-row">
+                  <span className="atlas-legend-item">
+                    <span className="atlas-swatch" style={{ background: item.color }} />
+                    {item.name}
+                  </span>
+                  <span className="atlas-legend-value">{item.value}</span>
+                </div>
+              ))}
+            </div>
+          </section>
+        </div>
 
         {/* Syndromes & curation queue */}
-        <section className="atlas-section">
-          <div className="atlas-two-col">
-            <div>
-              <SectionHeading
-                index="04"
-                title="Venom Syndromes & Types"
-                description="Primary clinical/mechanistic classifications represented"
-              />
-              <div className="atlas-stack-tight">
-                {venomTypeCounts.map((vt) => (
-                  <MeterBar
-                    key={vt.name}
-                    label={vt.fullName}
-                    count={vt.count}
-                    total={stats.speciesCount}
-                  />
-                ))}
-              </div>
+        <div className="lab-grid-2">
+          <section className="atlas-section">
+            <SectionHeading
+              index="04"
+              title="Venom Syndromes & Types"
+              description="Primary clinical/mechanistic classifications represented"
+            />
+            <div className="atlas-stack-tight">
+              {venomTypeCounts.map((vt) => (
+                <MeterBar
+                  key={vt.name}
+                  label={vt.fullName}
+                  count={vt.count}
+                  total={stats.speciesCount}
+                />
+              ))}
             </div>
+          </section>
 
-            <div>
-              <SectionHeading
-                index="05"
-                title="Curation Priority Queue"
-                description="Profiles with the lowest auto-computed completeness scores (good targets for clinical/proteomic enrichment)"
-              />
-              <div className="atlas-queue">
-                {lowestCompleteness.map((s, index) => (
-                  <div key={s.id} className="atlas-queue-row">
-                    <span className="atlas-queue-rank">{String(index + 1).padStart(2, '0')}</span>
-                    <div className="atlas-queue-name">
-                      <AppLink to={`/species/${s.slug}`} className="atlas-queue-link">
-                        {s.scientificName}
-                      </AppLink>
-                      <span className="atlas-queue-meta">
-                        {s.commonNames[0]} · Missing:{' '}
-                        {[
-                          !s.completeness.clinical && 'clinical',
-                          !s.completeness.quantifiedProteome && 'quantified %',
-                          !s.completeness.genome && 'genome',
-                        ]
-                          .filter(Boolean)
-                          .join(', ') || 'minor details'}
-                      </span>
-                    </div>
-                    <ToneBadge label={`${s.completeness.score}%`} tone="warning" />
+          <section className="atlas-section">
+            <SectionHeading
+              index="05"
+              title="Curation Priority Queue"
+              description="Profiles with the lowest auto-computed completeness scores (good targets for clinical/proteomic enrichment)"
+            />
+            <div className="atlas-queue">
+              {lowestCompleteness.map((s, index) => (
+                <div key={s.id} className="atlas-queue-row">
+                  <span className="atlas-queue-rank">{String(index + 1).padStart(2, '0')}</span>
+                  <div className="atlas-queue-name">
+                    <AppLink to={`/species/${s.slug}`} className="atlas-queue-link">
+                      {s.scientificName}
+                    </AppLink>
+                    <span className="atlas-queue-meta">
+                      {s.commonNames[0]} · Missing:{' '}
+                      {[
+                        !s.completeness.clinical && 'clinical',
+                        !s.completeness.quantifiedProteome && 'quantified %',
+                        !s.completeness.genome && 'genome',
+                      ]
+                        .filter(Boolean)
+                        .join(', ') || 'minor details'}
+                    </span>
                   </div>
-                ))}
-              </div>
+                  <ToneBadge label={`${s.completeness.score}%`} tone="warning" />
+                </div>
+              ))}
             </div>
-          </div>
-        </section>
+          </section>
+        </div>
 
         {/* Taxa roadmap */}
         <section className="atlas-section">

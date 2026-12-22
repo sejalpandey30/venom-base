@@ -7,7 +7,7 @@ An extensible, literature-verified multi-taxon dashboard showcasing medically im
 - **20 medically important snake species** migrated from the single-file prototype into a modular, Zod-validated JSON repository (10 Elapidae, 10 Viperidae).
 - **73 deduplicated, API-audited references** (**72 verified** via PubMed E-utilities / Europe PMC / Crossref / VenomZone + **1 secondary** government press release, **0 broken**). See [docs/reference-audit.md](docs/reference-audit.md).
 - **Multi-taxon & multi-venom ready**: Folder layout, schemas, and starter toxin families pre-configured for `snakes`, `spiders`, `scorpions`, `cone-snails`, `jellyfish`, `cephalopods`, `lizards`, `amphibians`, and `hymenoptera`.
-- **Full dashboard suite** (redesigned as a specimen-atlas interface on the Astryx design system):
+- **Full dashboard suite** (redesigned as a lab-console interface on the Astryx design system):
   - **Overview**: collection ledger, interactive `d3-geo` world map, toxin-family & antivenom charts, venom syndrome bars, curation priority queue, and taxa roadmap.
   - **Explorer**: Fast weighted search with synonym expansion, safe text highlighting, multi-facet filters (group, family, region, venom type, antivenom status, toxin chips), keyboard shortcuts (`/`, `Esc`), and deep-linked profiles.
   - **Species Detail**: Distribution map, composition table + quantified charts, accurate per-claim citations (fixing the prototype's hardcoded genome `S3` bug), external DB links, and **Markdown / BibTeX** export.
@@ -67,7 +67,7 @@ tests/                     # Vitest tests
 
 ## Design System & Theme
 
-The interface is built on the [Astryx](https://github.com/facebook/astryx) design system (`@astryxdesign/core@0.7.0`) with a custom "Specimen Atlas" theme in `src/theme.ts`: bone-paper surfaces, ink text, a single serpent-green accent, Newsreader for headings and Latin names, IBM Plex Sans for UI copy, and IBM Plex Mono for identifiers and citations.
+The interface is built on the [Astryx](https://github.com/facebook/astryx) design system (`@astryxdesign/core@0.7.0`) with a custom "Venom Lab Console" theme in `src/theme.ts`: an obsidian dark mode with acid-lime data accents and a clean daylight-lab light mode, Space Grotesk for headings, Inter for UI copy, and JetBrains Mono for identifiers, labels, and citations. The shell is a sticky console sidebar on desktop with a compact top bar and pill nav on mobile; content sits in rounded bento panels, and the overview opens with a fluorescent specimen scan generated for the theme.
 
 The theme is compiled ahead of time. After editing `src/theme.ts`, rebuild the committed artifacts:
 

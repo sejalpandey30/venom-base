@@ -77,13 +77,21 @@ interface LedgerCellProps {
   label: ReactNode;
   value: ReactNode;
   sub?: ReactNode;
+  icon?: ReactNode;
 }
 
-/** One cell in the hairline-divided statistics ledger. */
-export function LedgerCell({ label, value, sub }: LedgerCellProps) {
+/** One tile in the statistics readout strip. */
+export function LedgerCell({ label, value, sub, icon }: LedgerCellProps) {
   return (
     <div className="atlas-ledger-cell">
-      <span className="atlas-ledger-label">{label}</span>
+      <span className="atlas-ledger-top">
+        {icon ? (
+          <span className="atlas-ledger-icon" aria-hidden="true">
+            {icon}
+          </span>
+        ) : null}
+        <span className="atlas-ledger-label">{label}</span>
+      </span>
       <span className="atlas-ledger-value">{value}</span>
       {sub ? <span className="atlas-ledger-sub">{sub}</span> : null}
     </div>

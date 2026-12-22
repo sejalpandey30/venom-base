@@ -1,20 +1,29 @@
 import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-import { Moon, Sun } from 'lucide-react';
+import {
+  BookOpenText,
+  FlaskConical,
+  GitCompareArrows,
+  LayoutDashboard,
+  Moon,
+  PlusCircle,
+  Search,
+  Sun,
+  Syringe,
+} from 'lucide-react';
 import { Icon } from '@astryxdesign/core/Icon';
-import { IconButton } from '@astryxdesign/core/IconButton';
 import { DATASET } from '@/lib/dataset';
 import { useColorMode } from '@/color-mode';
 import { AppLink } from '@/components/AppLink';
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Overview', index: '01', isEnd: true },
-  { to: '/explorer', label: 'Explorer', index: '02' },
-  { to: '/compare', label: 'Compare', index: '03' },
-  { to: '/toxins', label: 'Toxins', index: '04' },
-  { to: '/antivenoms', label: 'Antivenoms', index: '05' },
-  { to: '/sources', label: 'Sources', index: '06' },
-  { to: '/contribute', label: 'Add Species', index: '07' },
+  { to: '/', label: 'Overview', index: '01', icon: LayoutDashboard, isEnd: true },
+  { to: '/explorer', label: 'Explorer', index: '02', icon: Search },
+  { to: '/compare', label: 'Compare', index: '03', icon: GitCompareArrows },
+  { to: '/toxins', label: 'Toxins', index: '04', icon: FlaskConical },
+  { to: '/antivenoms', label: 'Antivenoms', index: '05', icon: Syringe },
+  { to: '/sources', label: 'Sources', index: '06', icon: BookOpenText },
+  { to: '/contribute', label: 'Add Species', index: '07', icon: PlusCircle },
 ];
 
 export function Layout() {
@@ -22,6 +31,7 @@ export function Layout() {
   const { mode, toggleMode } = useColorMode();
   const { stats } = DATASET;
   const isDark = mode === 'dark';
+  const modeLabel = isDark ? 'Light mode' : 'Dark mode';
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -30,10 +40,26 @@ export function Layout() {
   const isActive = (to: string, isEnd?: boolean) =>
     isEnd ? pathname === '/' : pathname === to || pathname.startsWith(`${to}/`);
 
+  const renderNavLinks = (className: string) =>
+    NAV_ITEMS.map(({ to, label, index, icon, isEnd }) => (
+      <AppLink
+        key={to}
+        to={to}
+        className={className}
+        aria-current={isActive(to, isEnd) ? 'page' : undefined}
+      >
+        <Icon icon={icon} size="sm" />
+        <span className="lab-nav-label">{label}</span>
+        <span className="lab-nav-index" aria-hidden="true">
+          {index}
+        </span>
+      </AppLink>
+    ));
+
   return (
-    <div className="atlas-shell">
+    <div className="lab-shell">
       <a
-        className="atlas-skip-link"
+        className="lab-skip-link"
         href="#main"
         onClick={(event) => {
           // HashRouter owns the URL fragment, so move focus without touching it.
@@ -44,77 +70,103 @@ export function Layout() {
         Skip to content
       </a>
 
-      <header className="atlas-masthead">
-        <div className="atlas-container">
-          <div className="atlas-topbar">
-            <AppLink to="/" className="atlas-brand">
-              <span className="atlas-brand-mark" aria-hidden="true">
-                VK
-              </span>
-              <span className="atlas-brand-text">
-                <span className="atlas-brand-title">Venom Knowledge Base</span>
-                <span className="atlas-brand-sub">
-                  {stats.speciesCount} species · {stats.verifiedReferenceCount}/{stats.referenceCount}{' '}
-                  verified refs
-                </span>
-              </span>
-            </AppLink>
+      <aside className="lab-rail">
+        <AppLink to="/" className="lab-brand">
+          <span className="lab-brand-mark" aria-hidden="true">
+            VK
+          </span>
+          <span className="lab-brand-text">
+            <span className="lab-brand-title">Venom Knowledge Base</span>
+            <span className="lab-brand-sub">
+              {stats.speciesCount} species · {stats.verifiedReferenceCount}/{stats.referenceCount}{' '}
+              verified
+            </span>
+          </span>
+        </AppLink>
 
-            <div className="atlas-topbar-actions">
-              <span className="atlas-topbar-note">Research reference · not medical advice</span>
-              <IconButton
-                label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
-                tooltip={isDark ? 'Light mode' : 'Dark mode'}
-                variant="ghost"
-                size="sm"
-                icon={<Icon icon={isDark ? Sun : Moon} size="sm" />}
-                onClick={toggleMode}
-              />
-            </div>
-          </div>
-
-          <nav className="atlas-nav" aria-label="Main navigation">
-            {NAV_ITEMS.map(({ to, label, index, isEnd }) => (
-              <AppLink
-                key={to}
-                to={to}
-                className="atlas-nav-link"
-                aria-current={isActive(to, isEnd) ? 'page' : undefined}
-              >
-                <span className="atlas-nav-index" aria-hidden="true">
-                  {index}
-                </span>
-                <span>{label}</span>
-              </AppLink>
-            ))}
+        <div className="lab-rail-section">
+          <span className="lab-rail-label">Console</span>
+          <nav className="lab-nav" aria-label="Main navigation">
+            {renderNavLinks('lab-nav-link')}
           </nav>
         </div>
-      </header>
 
-      <main id="main" className="atlas-main" tabIndex={-1}>
-        <div className="atlas-container">
-          <Outlet />
+        <div className="lab-rail-foot">
+          <div className="lab-status">
+            <span className="lab-pulse" aria-hidden="true" />
+            <span>
+              <strong>Literature verified</strong>
+              <br />
+              {stats.verifiedReferenceCount}/{stats.referenceCount} references audited ·{' '}
+              {stats.regionCount} regions mapped
+            </span>
+          </div>
+          <button
+            type="button"
+            className="lab-mode-btn"
+            onClick={toggleMode}
+            aria-label={`Switch to ${isDark ? 'light' : 'dark'} mode`}
+          >
+            <Icon icon={isDark ? Sun : Moon} size="sm" />
+            <span>{modeLabel}</span>
+          </button>
         </div>
-      </main>
+      </aside>
 
-      <footer className="atlas-footer">
-        <div className="atlas-container">
-          <div className="atlas-footer-row">
-            <div className="atlas-footer-note">
-              <Icon icon="warning" color="warning" size="sm" />
-              <span>
-                <strong>Research &amp; educational reference only — not medical advice.</strong>{' '}
-                Summaries are paraphrased from cited peer-reviewed sources and verified against
-                PubMed, Europe PMC, and Crossref. Always consult primary literature and emergency
-                medical care for any envenoming.
+      <div className="lab-column">
+        <header className="lab-mobilebar">
+          <AppLink to="/" className="lab-brand">
+            <span className="lab-brand-mark" aria-hidden="true">
+              VK
+            </span>
+            <span className="lab-brand-text">
+              <span className="lab-brand-title">Venom Knowledge Base</span>
+              <span className="lab-brand-sub">
+                {stats.speciesCount} species · {stats.verifiedReferenceCount}/
+                {stats.referenceCount} verified
               </span>
-            </div>
-            <div className="atlas-footer-date">
-              Data compiled: {DATASET.generatedAt.slice(0, 10)}
+            </span>
+          </AppLink>
+          <button
+            type="button"
+            className="lab-mode-btn lab-mode-btn-icon"
+            onClick={toggleMode}
+            aria-label={`Switch to ${isDark ? 'light' : 'dark'} mode`}
+            title={modeLabel}
+          >
+            <Icon icon={isDark ? Sun : Moon} size="sm" />
+          </button>
+        </header>
+
+        <nav className="lab-mobilenav" aria-label="Main navigation">
+          {renderNavLinks('lab-nav-link lab-mobilenav-link')}
+        </nav>
+
+        <main id="main" className="lab-main" tabIndex={-1}>
+          <div className="lab-container">
+            <Outlet />
+          </div>
+        </main>
+
+        <footer className="lab-footer">
+          <div className="lab-container">
+            <div className="atlas-footer-row">
+              <div className="atlas-footer-note">
+                <Icon icon="warning" color="warning" size="sm" />
+                <span>
+                  <strong>Research &amp; educational reference only — not medical advice.</strong>{' '}
+                  Summaries are paraphrased from cited peer-reviewed sources and verified against
+                  PubMed, Europe PMC, and Crossref. Always consult primary literature and emergency
+                  medical care for any envenoming.
+                </span>
+              </div>
+              <div className="atlas-footer-date">
+                Data compiled: {DATASET.generatedAt.slice(0, 10)}
+              </div>
             </div>
           </div>
-        </div>
-      </footer>
+        </footer>
+      </div>
     </div>
   );
 }
