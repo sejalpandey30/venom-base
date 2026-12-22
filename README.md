@@ -72,7 +72,7 @@ The interface is built on the [Astryx](https://github.com/facebook/astryx) desig
 The theme is compiled ahead of time. After editing `src/theme.ts`, rebuild the committed artifacts:
 
 ```bash
-npx @astryxdesign/cli@0.7.0 theme build src/theme.ts --out src/theme.css
+npx --yes --legacy-peer-deps @astryxdesign/cli@0.7.0 theme build src/theme.ts --out src/theme.css
 ```
 
 This regenerates `src/theme.css`, `src/venom-atlas.js`, and their declarations. Fonts are loaded in `index.html`.
